@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://natureimg.guobao.org/sitemap.xml

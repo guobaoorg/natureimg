@@ -1,0 +1,2219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自然影像 · Nature Images · 国宝地图影像分站</title>
+<meta name="description" content="自然影像（Nature Images）：100 张国宝地图已核验免费商用图片，附作者、许可与来源。">
+<link rel="canonical" href="https://natureimg.guobao.org/">
+<meta property="og:title" content="自然影像 · Nature Images · 国宝地图影像分站">
+<meta property="og:description" content="自然影像（Nature Images）：100 张国宝地图已核验免费商用图片，附作者、许可与来源。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://natureimg.guobao.org/">
+<meta property="og:site_name" content="国宝地图">
+<meta name="theme-color" content="#B22222">
+<style>
+:root { color-scheme: light; --bg:#FAF8F3; --card:#FDFCFA; --text:#2D2416; --muted:#756855; --accent:#B22222; --accent-soft:#FDE8E8; --border:#E5E0D5; --chip:#F1ECE2; }
+html[data-theme="dark"] { color-scheme: dark; --bg:#16120C; --card:#211C15; --text:#F5EFE6; --muted:#94a3b8; --accent:#F08A7E; --accent-soft:#3a211f; --border:#332C22; --chip:#2a241c; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; line-height:1.6; }
+a { color:var(--accent); }
+.skip { position:absolute; left:-999px; top:0; background:var(--accent); color:#fff; padding:.5rem .9rem; border-radius:0 0 8px 0; z-index:100; }
+.skip:focus { left:0; }
+.site-header { position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--border); }
+.header-inner { max-width:1440px; margin:0 auto; padding:.65rem 1.25rem; display:flex; align-items:center; gap:.75rem; flex-wrap:wrap; }
+.brand { display:flex; align-items:center; gap:.45rem; font-weight:800; font-size:1.02rem; color:var(--text); text-decoration:none; margin-right:auto; }
+.brand span.ico { font-size:1.2rem; }
+.brand small { font-weight:500; color:var(--muted); font-size:.76rem; margin-left:.25rem; }
+.header-nav { display:flex; gap:.25rem; flex-wrap:wrap; align-items:center; }
+.header-nav a { color:var(--muted); text-decoration:none; font-size:.82rem; padding:.35rem .6rem; border-radius:999px; white-space:nowrap; }
+.header-nav a:hover { color:var(--text); background:var(--chip); }
+.header-nav a.current { background:var(--accent-soft); color:var(--accent); font-weight:700; }
+.theme-btn { border:1px solid var(--border); background:var(--card); color:var(--text); width:36px; height:36px; border-radius:50%; cursor:pointer; font-size:1rem; }
+.hero { max-width:1440px; margin:0 auto; padding:2.25rem 1.25rem 1rem; }
+.hero .eyebrow { display:inline-block; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--accent); background:var(--accent-soft); padding:.25rem .65rem; border-radius:999px; margin-bottom:.6rem; }
+.hero h1 { font-size:clamp(1.7rem,3.6vw,2.6rem); line-height:1.2; margin:.1rem 0 .35rem; letter-spacing:-.01em; }
+.hero .en { color:var(--muted); font-size:1rem; margin:0 0 .6rem; }
+.hero .desc { color:var(--muted); max-width:820px; font-size:.92rem; margin:0; }
+.hero .note { margin-top:.7rem; font-size:.78rem; color:var(--muted); }
+.toolbar { max-width:1440px; margin:1rem auto 0; padding:0 1.25rem; display:flex; gap:.75rem; align-items:center; flex-wrap:wrap; }
+.search-wrap { flex:1; min-width:220px; position:relative; }
+.search-wrap input { width:100%; padding:.65rem 1rem .65rem 2.25rem; border-radius:999px; border:1px solid var(--border); background:var(--card); color:var(--text); font-size:.9rem; outline:none; }
+.search-wrap input:focus { border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }
+.search-wrap::before { content:"🔍"; position:absolute; left:.8rem; top:50%; transform:translateY(-50%); font-size:.85rem; opacity:.75; }
+.count { font-size:.82rem; color:var(--muted); white-space:nowrap; }
+.gallery { max-width:1440px; margin:1.25rem auto 0; padding:0 1.25rem 3rem; columns:4 250px; column-gap:1rem; }
+.card { break-inside:avoid; margin:0 0 1rem; background:var(--card); border:1px solid var(--border); border-radius:14px; overflow:hidden; box-shadow:0 1px 2px rgba(0,0,0,.03); }
+.card[hidden] { display:none; }
+.card__media { display:block; background:var(--chip); line-height:0; }
+.card__media img { display:block; width:100%; height:auto; }
+.card__body { padding:.75rem .85rem .8rem; }
+.card__badge { display:inline-block; font-size:.66rem; font-weight:700; color:#8b5a00; background:#fef3e2; border:1px solid #f0d9b5; padding:.1rem .45rem; border-radius:999px; margin-bottom:.35rem; }
+html[data-theme="dark"] .card__badge { color:#f2c879; background:#33260d; border-color:#5a451a; }
+.card__title { font-size:.92rem; font-weight:700; margin:0 0 .15rem; line-height:1.45; }
+.card__title-en { font-size:.76rem; color:var(--muted); margin:0 0 .45rem; line-height:1.4; }
+.card__caption { font-size:.72rem; color:var(--muted); margin:0 0 .45rem; line-height:1.5; }
+.card__meta { font-size:.72rem; color:var(--muted); margin:0 0 .5rem; line-height:1.5; word-break:break-word; }
+.card__meta a { color:var(--muted); text-decoration:underline; text-underline-offset:2px; }
+.card__links { display:flex; flex-wrap:wrap; gap:.35rem .75rem; font-size:.76rem; }
+.card__links a { text-decoration:none; font-weight:600; }
+.card__links a:hover { text-decoration:underline; }
+details { margin-top:.55rem; font-size:.72rem; color:var(--muted); }
+details summary { cursor:pointer; user-select:none; }
+.variants { display:flex; flex-wrap:wrap; gap:.35rem; margin-top:.4rem; }
+.variants a { border:1px solid var(--border); border-radius:999px; padding:.15rem .5rem; text-decoration:none; font-size:.68rem; color:var(--text); background:var(--bg); }
+.empty-state { max-width:760px; margin:2rem auto 4rem; padding:2rem 1.5rem; background:var(--card); border:1px solid var(--border); border-radius:16px; text-align:center; }
+.empty-state .big { font-size:2.4rem; margin-bottom:.5rem; }
+.empty-state h2 { margin:.2rem 0 .6rem; font-size:1.2rem; }
+.empty-state p { color:var(--muted); font-size:.9rem; margin:.4rem auto; max-width:560px; }
+.empty-state .actions { display:flex; gap:.6rem; justify-content:center; flex-wrap:wrap; margin-top:1rem; }
+.btn { display:inline-block; padding:.55rem 1rem; border-radius:999px; font-size:.85rem; font-weight:700; text-decoration:none; background:var(--accent); color:#fff; }
+html[data-theme="dark"] .btn { color:#16120C; }
+.btn.ghost { background:transparent; color:var(--text); border:1px solid var(--border); }
+footer { border-top:1px solid var(--border); padding:1.5rem 1.25rem 2.2rem; color:var(--muted); font-size:.78rem; text-align:center; }
+footer a { color:var(--muted); }
+@media (max-width:720px) { .header-inner { padding:.55rem .9rem; } .header-nav a { padding:.3rem .45rem; font-size:.78rem; } .gallery { columns:2 150px; column-gap:.7rem; padding:0 .9rem 2.4rem; } .card { margin-bottom:.7rem; border-radius:11px; } .hero { padding:1.5rem .9rem .5rem; } .toolbar { padding:0 .9rem; } }
+@media (max-width:420px) { .gallery { columns:1; } }
+</style>
+<script>(function(){try{var s=localStorage.getItem('guobao_theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#mainContent">跳到主要内容</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="https://natureimg.guobao.org/"><span class="ico">🖼️</span>国保影像<small>Guobao Images</small></a>
+    <nav class="header-nav" aria-label="影像分站导航"><a href="https://test.guobao.org/">主站</a><a href="https://sites.guobao.org/">古建</a><a href="https://relics.guobao.org/">文物</a><a href="https://nature.guobao.org/">自然</a><a href="https://craft.guobao.org/">非遗</a><a href="https://relicsimg.guobao.org/">文物影像</a><a href="https://natureimg.guobao.org/" class="current" aria-current="page">自然影像</a><a href="https://craftimg.guobao.org/">非遗影像</a><a href="https://sitesimg.guobao.org/">建筑影像</a></nav>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+  </div>
+</header>
+<main id="mainContent">
+  <section class="hero">
+    <span class="eyebrow">Guobao Images · Nature Images</span>
+    <h1>自然影像</h1>
+    <p class="en">Nature Images</p>
+    <p class="desc">收录 100 张已核验可免费商用的图片：全部标注作者、许可协议与原始来源页，并提供多尺寸 WebP 下载。点击图片可前往对应的国宝地图分站条目。</p>
+    <p class="note">图片均为免费商用许可（CC BY / CC BY-SA / CC0 / Public Domain）；标注“同类题材参考图”者为该门类参考影像，非该条目专属实拍。</p>
+  </section>
+  <div class="toolbar">
+    <div class="search-wrap"><label for="imgSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索图片</label><input id="imgSearch" type="search" placeholder="搜索图片、条目、作者或许可…" autocomplete="off"></div>
+    <span class="count" id="imgCount">共 100 张</span>
+  </div>
+  <section class="gallery" id="imgGallery" aria-label="自然影像列表">
+<article class="card" data-search="大熊猫 giant panda 大熊猫（香港海洋公园）  j. patrick fischer cc by-sa 3.0 giant-panda">
+  <a class="card__media" href="https://nature.guobao.org/giant-panda/" aria-label="大熊猫">
+    <img src="/images/nature/giant-panda/giant-panda-ocean-park-w800.webp" alt="大熊猫 — Giant Panda" width="800" height="590" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">大熊猫</h2>
+    <p class="card__title-en">Giant Panda</p>
+    <p class="card__caption">大熊猫（香港海洋公园）</p>
+    <p class="card__meta">J. Patrick Fischer · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/giant-panda/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/giant-panda/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/giant-panda/giant-panda-ocean-park-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/giant-panda/giant-panda-ocean-park-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/giant-panda/giant-panda-ocean-park.jpg" download target="_blank" rel="noopener">原图 800×590</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="丹顶鹤 red-crowned crane 丹顶鹤在阿寒国际鹤中心上空飞翔  spaceaero2 cc by-sa 3.0 red-crowned-crane">
+  <a class="card__media" href="https://nature.guobao.org/red-crowned-crane/" aria-label="丹顶鹤">
+    <img src="/images/nature/red-crowned-crane/red-crowned-crane-akan-flight-w500.webp" alt="丹顶鹤 — Red-crowned Crane" width="500" height="750" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">丹顶鹤</h2>
+    <p class="card__title-en">Red-crowned Crane</p>
+    <p class="card__caption">丹顶鹤在阿寒国际鹤中心上空飞翔</p>
+    <p class="card__meta">Spaceaero2 · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/red-crowned-crane/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/red-crowned-crane/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Grus_japonensis_in_flight_at_Akan_International_Crane_Center.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/red-crowned-crane/red-crowned-crane-akan-flight-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/red-crowned-crane/red-crowned-crane-akan-flight-w500.webp" download target="_blank" rel="noopener">500w WebP</a><a href="/images/nature/red-crowned-crane/red-crowned-crane-akan-flight.jpg" download target="_blank" rel="noopener">原图 500×750</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="朱鹮 crested ibis 朱鹮栖息于树枝  ron knight cc by 2.0 crested-ibis">
+  <a class="card__media" href="https://nature.guobao.org/crested-ibis/" aria-label="朱鹮">
+    <img src="/images/nature/crested-ibis/crested-ibis-pair-tree-w640.webp" alt="朱鹮 — Crested Ibis" width="640" height="960" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">朱鹮</h2>
+    <p class="card__title-en">Crested Ibis</p>
+    <p class="card__caption">朱鹮栖息于树枝</p>
+    <p class="card__meta">Ron Knight · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a> · Creatures in Crisis (credit: Wikimedia Commons)</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/crested-ibis/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/crested-ibis/">English entry →</a>
+      <a href="https://creaturesincrisis.org/species/crested-ibis/" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/crested-ibis/crested-ibis-pair-tree-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/crested-ibis/crested-ibis-pair-tree-w640.webp" download target="_blank" rel="noopener">640w WebP</a><a href="/images/nature/crested-ibis/crested-ibis-pair-tree.jpg" download target="_blank" rel="noopener">原图 640×960</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="雪豹 snow leopard 雪豹肖像  tambako the jaguar cc by-sa 2.0 snow-leopard">
+  <a class="card__media" href="https://nature.guobao.org/snow-leopard/" aria-label="雪豹">
+    <img src="/images/nature/snow-leopard/snow-leopard-portrait-rheintal-w636.webp" alt="雪豹 — Snow Leopard" width="636" height="599" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">雪豹</h2>
+    <p class="card__title-en">Snow Leopard</p>
+    <p class="card__caption">雪豹肖像</p>
+    <p class="card__meta">Tambako The Jaguar · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/snow-leopard/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/snow-leopard/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Snow_leopard_portrait.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/snow-leopard/snow-leopard-portrait-rheintal-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/snow-leopard/snow-leopard-portrait-rheintal-w636.webp" download target="_blank" rel="noopener">636w WebP</a><a href="/images/nature/snow-leopard/snow-leopard-portrait-rheintal.jpg" download target="_blank" rel="noopener">原图 636×599</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="华南虎 south china tiger 华南虎在上海动物园  j. patrick fischer cc by-sa 3.0 south-china-tiger">
+  <a class="card__media" href="https://nature.guobao.org/south-china-tiger/" aria-label="华南虎">
+    <img src="/images/nature/south-china-tiger/south-china-tiger-shanghai-zoo-w770.webp" alt="华南虎 — South China Tiger" width="770" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">华南虎</h2>
+    <p class="card__title-en">South China Tiger</p>
+    <p class="card__caption">华南虎在上海动物园</p>
+    <p class="card__meta">J. Patrick Fischer · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/south-china-tiger/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/south-china-tiger/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:2012_Suedchinesischer_Tiger.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/south-china-tiger/south-china-tiger-shanghai-zoo-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/south-china-tiger/south-china-tiger-shanghai-zoo-w770.webp" download target="_blank" rel="noopener">770w WebP</a><a href="/images/nature/south-china-tiger/south-china-tiger-shanghai-zoo.jpg" download target="_blank" rel="noopener">原图 770×600</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="亚洲象 asian elephant 亚洲象在卡比尼河岸觅食  sukanta.daswiki cc by-sa 4.0 asian-elephant">
+  <a class="card__media" href="https://nature.guobao.org/asian-elephant/" aria-label="亚洲象">
+    <img src="/images/nature/asian-elephant/asian-elephant-kabini-w800.webp" alt="亚洲象 — Asian Elephant" width="800" height="727" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">亚洲象</h2>
+    <p class="card__title-en">Asian Elephant</p>
+    <p class="card__caption">亚洲象在卡比尼河岸觅食</p>
+    <p class="card__meta">Sukanta.daswiki · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/asian-elephant/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/asian-elephant/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Asiatic_Elephant_Kabini.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/asian-elephant/asian-elephant-kabini-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/asian-elephant/asian-elephant-kabini-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/asian-elephant/asian-elephant-kabini-w960.webp" download target="_blank" rel="noopener">960w WebP</a><a href="/images/nature/asian-elephant/asian-elephant-kabini.jpg" download target="_blank" rel="noopener">原图 960×872</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="扬子鳄 chinese alligator 扬子鳄（辛辛那提动物园）  greg hume cc by-sa 3.0 chinese-alligator">
+  <a class="card__media" href="https://nature.guobao.org/chinese-alligator/" aria-label="扬子鳄">
+    <img src="/images/nature/chinese-alligator/chinese-alligator-cincinnati-w800.webp" alt="扬子鳄 — Chinese Alligator" width="800" height="571" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">扬子鳄</h2>
+    <p class="card__title-en">Chinese Alligator</p>
+    <p class="card__caption">扬子鳄（辛辛那提动物园）</p>
+    <p class="card__meta">Greg Hume · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/chinese-alligator/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/chinese-alligator/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:ChineseAlligator15.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/chinese-alligator/chinese-alligator-cincinnati-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/chinese-alligator/chinese-alligator-cincinnati-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/chinese-alligator/chinese-alligator-cincinnati-w960.webp" download target="_blank" rel="noopener">960w WebP</a><a href="/images/nature/chinese-alligator/chinese-alligator-cincinnati.jpg" download target="_blank" rel="noopener">原图 960×685</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="川金丝猴 golden snub-nosed monkey 川金丝猴（上海动物园）  j. patrick fischer cc by-sa 3.0 golden-snouted-monkey">
+  <a class="card__media" href="https://nature.guobao.org/golden-snouted-monkey/" aria-label="川金丝猴">
+    <img src="/images/nature/golden-snouted-monkey/golden-snouted-monkey-shanghai-w800.webp" alt="川金丝猴 — Golden Snub-nosed Monkey" width="800" height="583" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">川金丝猴</h2>
+    <p class="card__title-en">Golden Snub-nosed Monkey</p>
+    <p class="card__caption">川金丝猴（上海动物园）</p>
+    <p class="card__meta">J. Patrick Fischer · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/golden-snouted-monkey/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/golden-snouted-monkey/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:2011_Rhinopithecus_roxellana.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/golden-snouted-monkey/golden-snouted-monkey-shanghai-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/golden-snouted-monkey/golden-snouted-monkey-shanghai-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/golden-snouted-monkey/golden-snouted-monkey-shanghai.jpg" download target="_blank" rel="noopener">原图 800×583</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="麋鹿 pere david's deer   paul whippey cc by-sa 3.0 pere-david-s-deer">
+  <a class="card__media" href="https://nature.guobao.org/pere-david-s-deer/" aria-label="麋鹿">
+    <img src="/images/nature/pere-david-s-deer/pere-david-deer-park-w384.webp" alt="麋鹿 — Pere David's Deer" width="384" height="576" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">麋鹿</h2>
+    <p class="card__title-en">Pere David's Deer</p>
+    
+    <p class="card__meta">Paul Whippey · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · FaunaHub (credit: Wikimedia Commons)</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/pere-david-s-deer/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/pere-david-s-deer/">English entry →</a>
+      <a href="https://faunahub.com/endangered-animals/species/pere-davids-deer" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/pere-david-s-deer/pere-david-deer-park-w384.webp" download target="_blank" rel="noopener">384w WebP</a><a href="/images/nature/pere-david-s-deer/pere-david-deer-park.jpg" download target="_blank" rel="noopener">原图 384×576</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="黑颈鹤 black-necked crane   sumeetmoghe cc by-sa 4.0 black-necked-crane">
+  <a class="card__media" href="https://nature.guobao.org/black-necked-crane/" aria-label="黑颈鹤">
+    <img src="/images/nature/black-necked-crane/black-necked-crane-commons-w800.webp" alt="黑颈鹤 — Black-necked Crane" width="800" height="800" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">黑颈鹤</h2>
+    <p class="card__title-en">Black-necked Crane</p>
+    
+    <p class="card__meta">Sumeetmoghe · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/black-necked-crane/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/black-necked-crane/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Black_necked_crane_at_Hanle.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/black-necked-crane/black-necked-crane-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/black-necked-crane/black-necked-crane-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/black-necked-crane/black-necked-crane-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/black-necked-crane/black-necked-crane-commons.jpg" download target="_blank" rel="noopener">原图 1920×1920</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="中华穿山甲 chinese pangolin   氏子 cc by-sa 4.0 chinese-pangolin">
+  <a class="card__media" href="https://nature.guobao.org/chinese-pangolin/" aria-label="中华穿山甲">
+    <img src="/images/nature/chinese-pangolin/chinese-pangolin-commons-w800.webp" alt="中华穿山甲 — Chinese Pangolin" width="800" height="800" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">中华穿山甲</h2>
+    <p class="card__title-en">Chinese Pangolin</p>
+    
+    <p class="card__meta">氏子 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/chinese-pangolin/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/chinese-pangolin/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E8%87%BA%E7%81%A3%E7%A9%BF%E5%B1%B1%E7%94%B2%E6%A8%99%E6%9C%AC.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/chinese-pangolin/chinese-pangolin-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/chinese-pangolin/chinese-pangolin-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/chinese-pangolin/chinese-pangolin-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/chinese-pangolin/chinese-pangolin-commons.jpg" download target="_blank" rel="noopener">原图 1920×1920</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="曲阜先师手植桧 qufu confucius cypress   zhangzhugang cc by-sa 4.0 confucius-hand-cypress">
+  <a class="card__media" href="https://nature.guobao.org/confucius-hand-cypress/" aria-label="曲阜先师手植桧">
+    <img src="/images/nature/confucius-hand-cypress/confucius-hand-cypress-commons-w800.webp" alt="曲阜先师手植桧 — Qufu Confucius Cypress" width="800" height="1200" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">曲阜先师手植桧</h2>
+    <p class="card__title-en">Qufu Confucius Cypress</p>
+    
+    <p class="card__meta">Zhangzhugang · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/confucius-hand-cypress/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/confucius-hand-cypress/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Qufu_Kong_Miao_2015.08.15_14-01-50.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/confucius-hand-cypress/confucius-hand-cypress-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/confucius-hand-cypress/confucius-hand-cypress-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/confucius-hand-cypress/confucius-hand-cypress-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/confucius-hand-cypress/confucius-hand-cypress-commons.jpg" download target="_blank" rel="noopener">原图 1920×2880</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="大熊猫国家公园 giant panda national park   zhou guanhuai cc by-sa 4.0 giant-panda-national-park">
+  <a class="card__media" href="https://nature.guobao.org/giant-panda-national-park/" aria-label="大熊猫国家公园">
+    <img src="/images/nature/giant-panda-national-park/giant-panda-national-park-commons-w800.webp" alt="大熊猫国家公园 — Giant Panda National Park" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">大熊猫国家公园</h2>
+    <p class="card__title-en">Giant Panda National Park</p>
+    
+    <p class="card__meta">Zhou Guanhuai · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/giant-panda-national-park/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/giant-panda-national-park/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Sichuan_Giant_Panda_Sanctuaries.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/giant-panda-national-park/giant-panda-national-park-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/giant-panda-national-park/giant-panda-national-park-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/giant-panda-national-park/giant-panda-national-park-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/giant-panda-national-park/giant-panda-national-park-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="绿孔雀 green peafowl   panji gusti akbar cc by-sa 4.0 green-peafowl">
+  <a class="card__media" href="https://nature.guobao.org/green-peafowl/" aria-label="绿孔雀">
+    <img src="/images/nature/green-peafowl/green-peafowl-commons-w800.webp" alt="绿孔雀 — Green Peafowl" width="800" height="571" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">绿孔雀</h2>
+    <p class="card__title-en">Green Peafowl</p>
+    
+    <p class="card__meta">Panji Gusti Akbar · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/green-peafowl/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/green-peafowl/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Javan_Green_Peafowl_in_Baluran_National_Park.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/green-peafowl/green-peafowl-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/green-peafowl/green-peafowl-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/green-peafowl/green-peafowl-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/green-peafowl/green-peafowl-commons.jpg" download target="_blank" rel="noopener">原图 1920×1371</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="戒台寺九龙松 jietai jiulong pine   rheins cc by 3.0 jietai-julong-pine">
+  <a class="card__media" href="https://nature.guobao.org/jietai-julong-pine/" aria-label="戒台寺九龙松">
+    <img src="/images/nature/jietai-julong-pine/jietai-julong-pine-commons-w800.webp" alt="戒台寺九龙松 — Jietai Jiulong Pine" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">戒台寺九龙松</h2>
+    <p class="card__title-en">Jietai Jiulong Pine</p>
+    
+    <p class="card__meta">rheins · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener license">CC BY 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/jietai-julong-pine/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/jietai-julong-pine/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E6%88%92%E5%8F%B0%E5%AF%BA%E5%8D%81%E5%A4%A7%E5%90%8D%E6%9D%BE%E4%B9%8B%E4%B9%9D%E9%BE%99%E6%9D%BE_-_Nine-Dragon_Pine_-_2012.04_-_panoramio.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/jietai-julong-pine/jietai-julong-pine-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/jietai-julong-pine/jietai-julong-pine-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/jietai-julong-pine/jietai-julong-pine-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/jietai-julong-pine/jietai-julong-pine-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="庐山三宝树 lushan three treasures trees   rheins cc by 3.0 lushan-three-treasures">
+  <a class="card__media" href="https://nature.guobao.org/lushan-three-treasures/" aria-label="庐山三宝树">
+    <img src="/images/nature/lushan-three-treasures/lushan-three-treasures-commons-w800.webp" alt="庐山三宝树 — Lushan Three Treasures Trees" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">庐山三宝树</h2>
+    <p class="card__title-en">Lushan Three Treasures Trees</p>
+    
+    <p class="card__meta">rheins · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener license">CC BY 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/lushan-three-treasures/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/lushan-three-treasures/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%AE%9D%E6%A0%91_-_Three_Anient_Trees_-_2016.05_-_panoramio.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/lushan-three-treasures/lushan-three-treasures-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/lushan-three-treasures/lushan-three-treasures-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/lushan-three-treasures/lushan-three-treasures-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/lushan-three-treasures/lushan-three-treasures-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="东北虎豹国家公园 northeast china tiger and leopard national park   appaloosa cc by-sa 3.0 northeast-china-tiger-and-leopard-national-park">
+  <a class="card__media" href="https://nature.guobao.org/northeast-china-tiger-and-leopard-national-park/" aria-label="东北虎豹国家公园">
+    <img src="/images/nature/northeast-china-tiger-and-leopard-national-park/northeast-china-tiger-and-leopard-national-park-commons-w800.webp" alt="东北虎豹国家公园 — Northeast China Tiger and Leopard National Park" width="800" height="532" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">东北虎豹国家公园</h2>
+    <p class="card__title-en">Northeast China Tiger and Leopard National Park</p>
+    
+    <p class="card__meta">Appaloosa · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/northeast-china-tiger-and-leopard-national-park/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/northeast-china-tiger-and-leopard-national-park/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:P.t.altaica_Head_3.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/northeast-china-tiger-and-leopard-national-park/northeast-china-tiger-and-leopard-national-park-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/northeast-china-tiger-and-leopard-national-park/northeast-china-tiger-and-leopard-national-park-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/northeast-china-tiger-and-leopard-national-park/northeast-china-tiger-and-leopard-national-park-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/northeast-china-tiger-and-leopard-national-park/northeast-china-tiger-and-leopard-national-park-commons.jpg" download target="_blank" rel="noopener">原图 1900×1264</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="中华秋沙鸭 scaly-sided merganser   bs thurner hof cc by-sa 3.0 scaly-sided-merganser">
+  <a class="card__media" href="https://nature.guobao.org/scaly-sided-merganser/" aria-label="中华秋沙鸭">
+    <img src="/images/nature/scaly-sided-merganser/scaly-sided-merganser-commons-w800.webp" alt="中华秋沙鸭 — Scaly-sided Merganser" width="800" height="640" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">中华秋沙鸭</h2>
+    <p class="card__title-en">Scaly-sided Merganser</p>
+    
+    <p class="card__meta">BS Thurner Hof · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/scaly-sided-merganser/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/scaly-sided-merganser/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:245_Schuppens%C3%A4ger_20091229.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/scaly-sided-merganser/scaly-sided-merganser-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/scaly-sided-merganser/scaly-sided-merganser-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/scaly-sided-merganser/scaly-sided-merganser-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/scaly-sided-merganser/scaly-sided-merganser-commons.jpg" download target="_blank" rel="noopener">原图 1920×1537</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="三江并流保护区 three parallel rivers   xiquinhosilva cc by 2.0 three-parallel-rivers">
+  <a class="card__media" href="https://nature.guobao.org/three-parallel-rivers/" aria-label="三江并流保护区">
+    <img src="/images/nature/three-parallel-rivers/three-parallel-rivers-commons-w800.webp" alt="三江并流保护区 — Three Parallel Rivers" width="800" height="534" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">三江并流保护区</h2>
+    <p class="card__title-en">Three Parallel Rivers</p>
+    
+    <p class="card__meta">xiquinhosilva · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/three-parallel-rivers/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/three-parallel-rivers/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:56762-Yunnan,_Three_Parallel_Rivers_02.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/three-parallel-rivers/three-parallel-rivers-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/three-parallel-rivers/three-parallel-rivers-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/three-parallel-rivers/three-parallel-rivers-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/three-parallel-rivers/three-parallel-rivers-commons.jpg" download target="_blank" rel="noopener">原图 1920×1282</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="藏羚羊 tibetan antelope   liuxingy cc by-sa 4.0 tibetan-antelope">
+  <a class="card__media" href="https://nature.guobao.org/tibetan-antelope/" aria-label="藏羚羊">
+    <img src="/images/nature/tibetan-antelope/tibetan-antelope-commons-w800.webp" alt="藏羚羊 — Tibetan Antelope" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">藏羚羊</h2>
+    <p class="card__title-en">Tibetan Antelope</p>
+    
+    <p class="card__meta">Liuxingy · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/tibetan-antelope/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/tibetan-antelope/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E6%9B%B2%E9%BA%BB%E8%8E%B1_%E5%8F%AF%E5%8F%AF%E8%A5%BF%E9%87%8C%E8%97%8F%E7%BE%9A%E7%BE%8A%E8%A7%82%E6%99%AF%E5%8F%B0%E9%99%84%E8%BF%91%E6%9C%9B%E5%90%91%E9%9D%92%E8%97%8F%E9%93%81%E8%B7%AF%E4%B8%8E%E9%9B%AA%E5%B1%B1.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/tibetan-antelope/tibetan-antelope-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/tibetan-antelope/tibetan-antelope-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/tibetan-antelope/tibetan-antelope-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/tibetan-antelope/tibetan-antelope-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="野骆驼 wild bactrian camel   john hill cc by-sa 3.0 wild-bactrian-camel">
+  <a class="card__media" href="https://nature.guobao.org/wild-bactrian-camel/" aria-label="野骆驼">
+    <img src="/images/nature/wild-bactrian-camel/wild-bactrian-camel-commons-w800.webp" alt="野骆驼 — Wild Bactrian Camel" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">野骆驼</h2>
+    <p class="card__title-en">Wild Bactrian Camel</p>
+    
+    <p class="card__meta">John Hill · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/wild-bactrian-camel/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/wild-bactrian-camel/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Wild_Bactrian_camel_on_road_east_of_Yarkand.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/wild-bactrian-camel/wild-bactrian-camel-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/wild-bactrian-camel/wild-bactrian-camel-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/wild-bactrian-camel/wild-bactrian-camel-commons-w1024.webp" download target="_blank" rel="noopener">1024w WebP</a><a href="/images/nature/wild-bactrian-camel/wild-bactrian-camel-commons.jpg" download target="_blank" rel="noopener">原图 1024×768</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="武夷山国家公园 wuyi mountain national park   gisling cc by 3.0 wuyi-mountain-national-park">
+  <a class="card__media" href="https://nature.guobao.org/wuyi-mountain-national-park/" aria-label="武夷山国家公园">
+    <img src="/images/nature/wuyi-mountain-national-park/wuyi-mountain-national-park-commons-w800.webp" alt="武夷山国家公园 — Wuyi Mountain National Park" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">武夷山国家公园</h2>
+    <p class="card__title-en">Wuyi Mountain National Park</p>
+    
+    <p class="card__meta">Gisling · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener license">CC BY 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/wuyi-mountain-national-park/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/wuyi-mountain-national-park/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E5%A4%B7%E5%B1%B1%E7%80%91%E5%B8%83.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/wuyi-mountain-national-park/wuyi-mountain-national-park-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/wuyi-mountain-national-park/wuyi-mountain-national-park-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/wuyi-mountain-national-park/wuyi-mountain-national-park-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/wuyi-mountain-national-park/wuyi-mountain-national-park-commons.jpg" download target="_blank" rel="noopener">原图 1800×1350</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="黄胸鹀 yellow-breasted bunting   manshanta ghimire cc by-sa 4.0 yellow-breasted-bunting">
+  <a class="card__media" href="https://nature.guobao.org/yellow-breasted-bunting/" aria-label="黄胸鹀">
+    <img src="/images/nature/yellow-breasted-bunting/yellow-breasted-bunting-commons-w800.webp" alt="黄胸鹀 — Yellow-breasted Bunting" width="800" height="914" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">黄胸鹀</h2>
+    <p class="card__title-en">Yellow-breasted Bunting</p>
+    
+    <p class="card__meta">Manshanta Ghimire · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/yellow-breasted-bunting/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/yellow-breasted-bunting/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Yellow-breasted_bunting_in_Nepal_02_-Cropped.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/yellow-breasted-bunting/yellow-breasted-bunting-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/yellow-breasted-bunting/yellow-breasted-bunting-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/yellow-breasted-bunting/yellow-breasted-bunting-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/yellow-breasted-bunting/yellow-breasted-bunting-commons.jpg" download target="_blank" rel="noopener">原图 1672×1911</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="百山祖冷杉 baishanzu fir   vyacheslav argenberg cc by 4.0 baishanzu-fir">
+  <a class="card__media" href="https://nature.guobao.org/baishanzu-fir/" aria-label="百山祖冷杉">
+    <img src="/images/nature/baishanzu-fir/baishanzu-fir-commons-w800.webp" alt="百山祖冷杉 — Baishanzu Fir" width="800" height="532" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">百山祖冷杉</h2>
+    <p class="card__title-en">Baishanzu Fir</p>
+    
+    <p class="card__meta">Vyacheslav Argenberg · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/baishanzu-fir/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/baishanzu-fir/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Zagedan_Lakes,_Mountain_cirque,_Caucasus_Mountains.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/baishanzu-fir/baishanzu-fir-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/baishanzu-fir/baishanzu-fir-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/baishanzu-fir/baishanzu-fir-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/baishanzu-fir/baishanzu-fir-commons.jpg" download target="_blank" rel="noopener">原图 1920×1276</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="海南坡鹿 hainan eld's deer   original uploader was shultzc at en.wikipedia cc by-sa 3.0 hainan-eld-s-deer">
+  <a class="card__media" href="https://nature.guobao.org/hainan-eld-s-deer/" aria-label="海南坡鹿">
+    <img src="/images/nature/hainan-eld-s-deer/hainan-eld-s-deer-commons-w800.webp" alt="海南坡鹿 — Hainan Eld's Deer" width="800" height="1067" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">海南坡鹿</h2>
+    <p class="card__title-en">Hainan Eld's Deer</p>
+    
+    <p class="card__meta">Original uploader was Shultzc at en.wikipedia · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/hainan-eld-s-deer/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/hainan-eld-s-deer/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Chinese_Money_Tree.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/hainan-eld-s-deer/hainan-eld-s-deer-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/hainan-eld-s-deer/hainan-eld-s-deer-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/hainan-eld-s-deer/hainan-eld-s-deer-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/hainan-eld-s-deer/hainan-eld-s-deer-commons.jpg" download target="_blank" rel="noopener">原图 1920×2560</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="浮来山银杏王 fulai ginkgo king   dietmar rabich cc by-sa 4.0 julai-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/julai-ginkgo/" aria-label="浮来山银杏王">
+    <img src="/images/nature/julai-ginkgo/julai-ginkgo-commons-w800.webp" alt="浮来山银杏王 — Fulai Ginkgo King" width="800" height="1067" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">浮来山银杏王</h2>
+    <p class="card__title-en">Fulai Ginkgo King</p>
+    
+    <p class="card__meta">Dietmar Rabich · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/julai-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/julai-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ginkgo-Blatt_--_2024_--_6855.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/julai-ginkgo/julai-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/julai-ginkgo/julai-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/julai-ginkgo/julai-ginkgo-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/julai-ginkgo/julai-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1920×2560</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="洛阳白马寺古银杏 luoyang white horse ginkgo   steffen bauer saatpilot cc by 4.0 luoyang-white-horse-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/luoyang-white-horse-ginkgo/" aria-label="洛阳白马寺古银杏">
+    <img src="/images/nature/luoyang-white-horse-ginkgo/luoyang-white-horse-ginkgo-commons-w800.webp" alt="洛阳白马寺古银杏 — Luoyang White Horse Ginkgo" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">洛阳白马寺古银杏</h2>
+    <p class="card__title-en">Luoyang White Horse Ginkgo</p>
+    
+    <p class="card__meta">Steffen Bauer SaatPilot · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/luoyang-white-horse-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/luoyang-white-horse-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_(ginkgo),_young_ginkgo_tree_with_fan-shaped_leaves_and_developing_seed-bearing_structures_(SaatPilot).jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/luoyang-white-horse-ginkgo/luoyang-white-horse-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/luoyang-white-horse-ginkgo/luoyang-white-horse-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/luoyang-white-horse-ginkgo/luoyang-white-horse-ginkgo-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/luoyang-white-horse-ginkgo/luoyang-white-horse-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="千家寨野生茶树王 qianjiazhai tea king   il lupa cc by-sa 4.0 qianjiazhai-tea-king">
+  <a class="card__media" href="https://nature.guobao.org/qianjiazhai-tea-king/" aria-label="千家寨野生茶树王">
+    <img src="/images/nature/qianjiazhai-tea-king/qianjiazhai-tea-king-commons-w800.webp" alt="千家寨野生茶树王 — Qianjiazhai Tea King" width="800" height="435" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">千家寨野生茶树王</h2>
+    <p class="card__title-en">Qianjiazhai Tea King</p>
+    
+    <p class="card__meta">Il lupa · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/qianjiazhai-tea-king/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/qianjiazhai-tea-king/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Chinese_Tea_Ceremony.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/qianjiazhai-tea-king/qianjiazhai-tea-king-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/qianjiazhai-tea-king/qianjiazhai-tea-king-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/qianjiazhai-tea-king/qianjiazhai-tea-king-commons-w1334.webp" download target="_blank" rel="noopener">1334w WebP</a><a href="/images/nature/qianjiazhai-tea-king/qianjiazhai-tea-king-commons.jpg" download target="_blank" rel="noopener">原图 1334×725</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="泉州开元寺古桑 quanzhou kaiyuan mulberry   tiadmeaeypm cc0 quanzhou-ancient-mulberry">
+  <a class="card__media" href="https://nature.guobao.org/quanzhou-ancient-mulberry/" aria-label="泉州开元寺古桑">
+    <img src="/images/nature/quanzhou-ancient-mulberry/quanzhou-ancient-mulberry-commons-w800.webp" alt="泉州开元寺古桑 — Quanzhou Kaiyuan Mulberry" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">泉州开元寺古桑</h2>
+    <p class="card__title-en">Quanzhou Kaiyuan Mulberry</p>
+    
+    <p class="card__meta">TIADMEAEYPM · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/quanzhou-ancient-mulberry/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/quanzhou-ancient-mulberry/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_JiHua_18_Ganli_Road_Gankeng_Ancient_Town_flora_n_trees_April_2025_R12S_02.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/quanzhou-ancient-mulberry/quanzhou-ancient-mulberry-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/quanzhou-ancient-mulberry/quanzhou-ancient-mulberry-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/quanzhou-ancient-mulberry/quanzhou-ancient-mulberry-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/quanzhou-ancient-mulberry/quanzhou-ancient-mulberry-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="嵩阳书院二将军柏 songyang erjiangjun cypress   tiadmeaeypm cc0 songyang-ergeneral-cypress">
+  <a class="card__media" href="https://nature.guobao.org/songyang-ergeneral-cypress/" aria-label="嵩阳书院二将军柏">
+    <img src="/images/nature/songyang-ergeneral-cypress/songyang-ergeneral-cypress-commons-w800.webp" alt="嵩阳书院二将军柏 — Songyang Erjiangjun Cypress" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">嵩阳书院二将军柏</h2>
+    <p class="card__title-en">Songyang Erjiangjun Cypress</p>
+    
+    <p class="card__meta">TIADMEAEYPM · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/songyang-ergeneral-cypress/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/songyang-ergeneral-cypress/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_JiHua_18_Ganli_Road_Gankeng_Ancient_Town_flora_n_Xi%27s_message_April_2025_R12S.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/songyang-ergeneral-cypress/songyang-ergeneral-cypress-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/songyang-ergeneral-cypress/songyang-ergeneral-cypress-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/songyang-ergeneral-cypress/songyang-ergeneral-cypress-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/songyang-ergeneral-cypress/songyang-ergeneral-cypress-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="泰山望人松 mount tai wangren pine   daderot cc0 taishan-wangren-pine">
+  <a class="card__media" href="https://nature.guobao.org/taishan-wangren-pine/" aria-label="泰山望人松">
+    <img src="/images/nature/taishan-wangren-pine/taishan-wangren-pine-commons-w800.webp" alt="泰山望人松 — Mount Tai Wangren Pine" width="800" height="852" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">泰山望人松</h2>
+    <p class="card__title-en">Mount Tai Wangren Pine</p>
+    
+    <p class="card__meta">Daderot · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/taishan-wangren-pine/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/taishan-wangren-pine/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Brush_pot_with_pine_tree_and_monkeys,_China,_Qing_dynasty,_1644-1911,_nephrite,_Asian_Art_Museum_SF_-_DSC08964.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/taishan-wangren-pine/taishan-wangren-pine-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/taishan-wangren-pine/taishan-wangren-pine-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/taishan-wangren-pine/taishan-wangren-pine-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/taishan-wangren-pine/taishan-wangren-pine-commons.jpg" download target="_blank" rel="noopener">原图 1920×2045</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="武当山古银杏 wudang ancient ginkgo   philip halling cc by-sa 2.0 wudang-ancient-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/wudang-ancient-ginkgo/" aria-label="武当山古银杏">
+    <img src="/images/nature/wudang-ancient-ginkgo/wudang-ancient-ginkgo-commons-w800.webp" alt="武当山古银杏 — Wudang Ancient Ginkgo" width="800" height="1197" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">武当山古银杏</h2>
+    <p class="card__title-en">Wudang Ancient Ginkgo</p>
+    
+    <p class="card__meta">Philip Halling · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/wudang-ancient-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/wudang-ancient-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ginkgo_tree_-_geograph.org.uk_-_7329035.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/wudang-ancient-ginkgo/wudang-ancient-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/wudang-ancient-ginkgo/wudang-ancient-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/wudang-ancient-ginkgo/wudang-ancient-ginkgo-commons-w1069.webp" download target="_blank" rel="noopener">1069w WebP</a><a href="/images/nature/wudang-ancient-ginkgo/wudang-ancient-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1069×1600</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="肇庆梅庵古梅 zhaoqing meian ancient plum   fumikas sagisavas cc0 zhaoqing-meian-plum">
+  <a class="card__media" href="https://nature.guobao.org/zhaoqing-meian-plum/" aria-label="肇庆梅庵古梅">
+    <img src="/images/nature/zhaoqing-meian-plum/zhaoqing-meian-plum-commons-w800.webp" alt="肇庆梅庵古梅 — Zhaoqing Meian Ancient Plum" width="800" height="800" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">肇庆梅庵古梅</h2>
+    <p class="card__title-en">Zhaoqing Meian Ancient Plum</p>
+    
+    <p class="card__meta">Fumikas Sagisavas · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/zhaoqing-meian-plum/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/zhaoqing-meian-plum/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:White_plum_blossom.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/zhaoqing-meian-plum/zhaoqing-meian-plum-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/zhaoqing-meian-plum/zhaoqing-meian-plum-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/zhaoqing-meian-plum/zhaoqing-meian-plum-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/zhaoqing-meian-plum/zhaoqing-meian-plum-commons.jpg" download target="_blank" rel="noopener">原图 1920×1920</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="东北豹 amur leopard   photo by derek ramsey (ram-man) cc by-sa 2.5 amur-leopard">
+  <a class="card__media" href="https://nature.guobao.org/amur-leopard/" aria-label="东北豹">
+    <img src="/images/nature/amur-leopard/amur-leopard-commons-w800.webp" alt="东北豹 — Amur Leopard" width="800" height="623" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">东北豹</h2>
+    <p class="card__title-en">Amur Leopard</p>
+    
+    <p class="card__meta">Photo by Derek Ramsey (Ram-Man) · <a href="https://creativecommons.org/licenses/by-sa/2.5/" target="_blank" rel="noopener license">CC BY-SA 2.5</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/amur-leopard/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/amur-leopard/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Amur_Leopard_Panthera_pardus_orientalis_Facing_Forward_1761px.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/amur-leopard/amur-leopard-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/amur-leopard/amur-leopard-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/amur-leopard/amur-leopard-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/amur-leopard/amur-leopard-commons.jpg" download target="_blank" rel="noopener">原图 1761×1371</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="黑脸琵鹭 black-faced spoonbill   cp9asngf cc by-sa 3.0 black-faced-spoonbill">
+  <a class="card__media" href="https://nature.guobao.org/black-faced-spoonbill/" aria-label="黑脸琵鹭">
+    <img src="/images/nature/black-faced-spoonbill/black-faced-spoonbill-commons-w800.webp" alt="黑脸琵鹭 — Black-faced Spoonbill" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">黑脸琵鹭</h2>
+    <p class="card__title-en">Black-faced Spoonbill</p>
+    
+    <p class="card__meta">Cp9asngf · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/black-faced-spoonbill/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/black-faced-spoonbill/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Black_faced_spoonbill_at_Niigata.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/black-faced-spoonbill/black-faced-spoonbill-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/black-faced-spoonbill/black-faced-spoonbill-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/black-faced-spoonbill/black-faced-spoonbill-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/black-faced-spoonbill/black-faced-spoonbill-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="褐马鸡 brown eared pheasant   somongkol teng from minneapolis, united states of america cc by 2.0 brown-eared-pheasant">
+  <a class="card__media" href="https://nature.guobao.org/brown-eared-pheasant/" aria-label="褐马鸡">
+    <img src="/images/nature/brown-eared-pheasant/brown-eared-pheasant-commons-w640.webp" alt="褐马鸡 — Brown Eared Pheasant" width="640" height="418" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">褐马鸡</h2>
+    <p class="card__title-en">Brown Eared Pheasant</p>
+    
+    <p class="card__meta">Somongkol Teng from Minneapolis, United States of America · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/brown-eared-pheasant/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/brown-eared-pheasant/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Crossoptilon_mantchuricum_-USA_-captive-8a.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/brown-eared-pheasant/brown-eared-pheasant-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/brown-eared-pheasant/brown-eared-pheasant-commons-w640.webp" download target="_blank" rel="noopener">640w WebP</a><a href="/images/nature/brown-eared-pheasant/brown-eared-pheasant-commons.jpg" download target="_blank" rel="noopener">原图 640×418</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="银杉 cathaya   charles76 cc by-sa 4.0 cathaya">
+  <a class="card__media" href="https://nature.guobao.org/cathaya/" aria-label="银杉">
+    <img src="/images/nature/cathaya/cathaya-commons-w800.webp" alt="银杉 — Cathaya" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">银杉</h2>
+    <p class="card__title-en">Cathaya</p>
+    
+    <p class="card__meta">Charles76 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/cathaya/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/cathaya/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:C%C3%B4nes_de_Cathaya_argyrophylla_au_jardin_jungle.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/cathaya/cathaya-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/cathaya/cathaya-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/cathaya/cathaya-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/cathaya/cathaya-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="中华凤头燕鸥 chinese crested tern   oregon state university cc by-sa 2.0 chinese-crested-tern">
+  <a class="card__media" href="https://nature.guobao.org/chinese-crested-tern/" aria-label="中华凤头燕鸥">
+    <img src="/images/nature/chinese-crested-tern/chinese-crested-tern-commons-w800.webp" alt="中华凤头燕鸥 — Chinese Crested Tern" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">中华凤头燕鸥</h2>
+    <p class="card__title-en">Chinese Crested Tern</p>
+    
+    <p class="card__meta">Oregon State University · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/chinese-crested-tern/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/chinese-crested-tern/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Chinese_crested_tern_colony.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/chinese-crested-tern/chinese-crested-tern-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/chinese-crested-tern/chinese-crested-tern-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/chinese-crested-tern/chinese-crested-tern-commons-w1280.webp" download target="_blank" rel="noopener">1280w WebP</a><a href="/images/nature/chinese-crested-tern/chinese-crested-tern-commons.jpg" download target="_blank" rel="noopener">原图 1280×853</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="中华鲟 chinese sturgeon   shizhao cc by-sa 3.0 chinese-sturgeon">
+  <a class="card__media" href="https://nature.guobao.org/chinese-sturgeon/" aria-label="中华鲟">
+    <img src="/images/nature/chinese-sturgeon/chinese-sturgeon-commons-w800.webp" alt="中华鲟 — Chinese Sturgeon" width="800" height="448" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">中华鲟</h2>
+    <p class="card__title-en">Chinese Sturgeon</p>
+    
+    <p class="card__meta">Shizhao · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/chinese-sturgeon/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/chinese-sturgeon/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Beijing_aquarium_1.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/chinese-sturgeon/chinese-sturgeon-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/chinese-sturgeon/chinese-sturgeon-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/chinese-sturgeon/chinese-sturgeon-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/chinese-sturgeon/chinese-sturgeon-commons.jpg" download target="_blank" rel="noopener">原图 1920×1076</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="中华白海豚 chinese white dolphin   user:takoradee cc by 2.5 chinese-white-dolphin">
+  <a class="card__media" href="https://nature.guobao.org/chinese-white-dolphin/" aria-label="中华白海豚">
+    <img src="/images/nature/chinese-white-dolphin/chinese-white-dolphin-commons-w800.webp" alt="中华白海豚 — Chinese White Dolphin" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">中华白海豚</h2>
+    <p class="card__title-en">Chinese White Dolphin</p>
+    
+    <p class="card__meta">user:takoradee · <a href="https://creativecommons.org/licenses/by/2.5/" target="_blank" rel="noopener license">CC BY 2.5</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/chinese-white-dolphin/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/chinese-white-dolphin/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Pink_Dolphin.JPG" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/chinese-white-dolphin/chinese-white-dolphin-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/chinese-white-dolphin/chinese-white-dolphin-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/chinese-white-dolphin/chinese-white-dolphin-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/chinese-white-dolphin/chinese-white-dolphin-commons.jpg" download target="_blank" rel="noopener">原图 1600×1200</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="云豹 clouded leopard   rushenb cc by-sa 4.0 clouded-leopard">
+  <a class="card__media" href="https://nature.guobao.org/clouded-leopard/" aria-label="云豹">
+    <img src="/images/nature/clouded-leopard/clouded-leopard-commons-w800.webp" alt="云豹 — Clouded Leopard" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">云豹</h2>
+    <p class="card__title-en">Clouded Leopard</p>
+    
+    <p class="card__meta">Rushenb · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/clouded-leopard/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/clouded-leopard/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Neofelis_nebulosa,_Clouded_leopard.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/clouded-leopard/clouded-leopard-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/clouded-leopard/clouded-leopard-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/clouded-leopard/clouded-leopard-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/clouded-leopard/clouded-leopard-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="都江堰张松银杏 dujiangyan zhangsong ginkgo   shizhao cc by-sa 3.0 dujiangyan-zhangsong-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/dujiangyan-zhangsong-ginkgo/" aria-label="都江堰张松银杏">
+    <img src="/images/nature/dujiangyan-zhangsong-ginkgo/dujiangyan-zhangsong-ginkgo-commons-w800.webp" alt="都江堰张松银杏 — Dujiangyan Zhangsong Ginkgo" width="800" height="1195" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">都江堰张松银杏</h2>
+    <p class="card__title-en">Dujiangyan Zhangsong Ginkgo</p>
+    
+    <p class="card__meta">Shizhao · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/dujiangyan-zhangsong-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/dujiangyan-zhangsong-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%9D%BE%E9%93%B6%E6%9D%8F.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/dujiangyan-zhangsong-ginkgo/dujiangyan-zhangsong-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/dujiangyan-zhangsong-ginkgo/dujiangyan-zhangsong-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/dujiangyan-zhangsong-ginkgo/dujiangyan-zhangsong-ginkgo-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/dujiangyan-zhangsong-ginkgo/dujiangyan-zhangsong-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1920×2868</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="贵州梵净山 fanjing mountain   mande5255881 cc by-sa 3.0 fanjing-mountain">
+  <a class="card__media" href="https://nature.guobao.org/fanjing-mountain/" aria-label="贵州梵净山">
+    <img src="/images/nature/fanjing-mountain/fanjing-mountain-commons-w700.webp" alt="贵州梵净山 — Fanjing Mountain" width="700" height="700" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">贵州梵净山</h2>
+    <p class="card__title-en">Fanjing Mountain</p>
+    
+    <p class="card__meta">Mande5255881 · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/fanjing-mountain/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/fanjing-mountain/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E6%A2%B5%E6%B7%A8%E5%B1%B1%E7%B4%85%E9%9B%B2%E9%87%91%E9%A0%82%EF%BC%88%E6%96%B0%E9%87%91%E9%A0%82%EF%BC%89.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/fanjing-mountain/fanjing-mountain-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/fanjing-mountain/fanjing-mountain-commons-w700.webp" download target="_blank" rel="noopener">700w WebP</a><a href="/images/nature/fanjing-mountain/fanjing-mountain-commons.jpg" download target="_blank" rel="noopener">原图 700×700</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="黑叶猴 françois' langur   ltshears cc by-sa 3.0 francois-langur">
+  <a class="card__media" href="https://nature.guobao.org/francois-langur/" aria-label="黑叶猴">
+    <img src="/images/nature/francois-langur/francois-langur-commons-w800.webp" alt="黑叶猴 — François' Langur" width="800" height="605" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">黑叶猴</h2>
+    <p class="card__title-en">François' Langur</p>
+    
+    <p class="card__meta">Ltshears · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/francois-langur/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/francois-langur/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:FrancoisLangur2_CincinnatiZoo.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/francois-langur/francois-langur-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/francois-langur/francois-langur-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/francois-langur/francois-langur-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/francois-langur/francois-langur-commons.jpg" download target="_blank" rel="noopener">原图 1920×1452</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="福州榕树王 fuzhou banyan king   scjiang cc by-sa 4.0 fuzhou-banyan-king">
+  <a class="card__media" href="https://nature.guobao.org/fuzhou-banyan-king/" aria-label="福州榕树王">
+    <img src="/images/nature/fuzhou-banyan-king/fuzhou-banyan-king-commons-w800.webp" alt="福州榕树王 — Fuzhou Banyan King" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">福州榕树王</h2>
+    <p class="card__title-en">Fuzhou Banyan King</p>
+    
+    <p class="card__meta">SCJiang · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/fuzhou-banyan-king/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/fuzhou-banyan-king/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:20171118_Platform_of_Fuzhou_Railway_Station_(Fuzhou_Metro)_01.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/fuzhou-banyan-king/fuzhou-banyan-king-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/fuzhou-banyan-king/fuzhou-banyan-king-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/fuzhou-banyan-king/fuzhou-banyan-king-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/fuzhou-banyan-king/fuzhou-banyan-king-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="金花茶 golden camellia   self cc by-sa 3.0 golden-camellia">
+  <a class="card__media" href="https://nature.guobao.org/golden-camellia/" aria-label="金花茶">
+    <img src="/images/nature/golden-camellia/golden-camellia-commons-w800.webp" alt="金花茶 — Golden Camellia" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">金花茶</h2>
+    <p class="card__title-en">Golden Camellia</p>
+    
+    <p class="card__meta">self · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/golden-camellia/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/golden-camellia/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Camellia_chrysantha.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/golden-camellia/golden-camellia-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/golden-camellia/golden-camellia-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/golden-camellia/golden-camellia-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/golden-camellia/golden-camellia-commons.jpg" download target="_blank" rel="noopener">原图 1600×1200</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="大鸨 great bustard   andrej chudý from slovakia cc by-sa 2.0 great-bustard">
+  <a class="card__media" href="https://nature.guobao.org/great-bustard/" aria-label="大鸨">
+    <img src="/images/nature/great-bustard/great-bustard-commons-w800.webp" alt="大鸨 — Great Bustard" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">大鸨</h2>
+    <p class="card__title-en">Great Bustard</p>
+    
+    <p class="card__meta">Andrej Chudý from Slovakia · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/great-bustard/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/great-bustard/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Drop_f%C3%BAzat%C3%BD_(Otis_tarda)_(2416576086).jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/great-bustard/great-bustard-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/great-bustard/great-bustard-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/great-bustard/great-bustard-commons.jpg" download target="_blank" rel="noopener">原图 800×600</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="海南热带雨林国家公园 hainan tropical rainforest national park   川号子 cc by 3.0 hainan-tropical-rainforest-national-park">
+  <a class="card__media" href="https://nature.guobao.org/hainan-tropical-rainforest-national-park/" aria-label="海南热带雨林国家公园">
+    <img src="/images/nature/hainan-tropical-rainforest-national-park/hainan-tropical-rainforest-national-park-commons-w800.webp" alt="海南热带雨林国家公园 — Hainan Tropical Rainforest National Park" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">海南热带雨林国家公园</h2>
+    <p class="card__title-en">Hainan Tropical Rainforest National Park</p>
+    
+    <p class="card__meta">川号子 · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener license">CC BY 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/hainan-tropical-rainforest-national-park/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/hainan-tropical-rainforest-national-park/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E5%8D%97%E5%9B%BD%E9%99%85%E6%97%85%E6%B8%B8%E5%B2%9B%E2%80%94%E2%80%94%E6%B5%B7%E5%8D%97%E9%B9%A6%E5%93%A5%E5%B2%AD%E5%8C%BA%E4%B8%AD%E7%9A%84%E7%9C%81%E9%81%93%E6%97%81%E6%99%AF%E8%A7%82%EF%BC%88%E4%B8%9C%E5%90%91%EF%BC%89_-_panoramio.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/hainan-tropical-rainforest-national-park/hainan-tropical-rainforest-national-park-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/hainan-tropical-rainforest-national-park/hainan-tropical-rainforest-national-park-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/hainan-tropical-rainforest-national-park/hainan-tropical-rainforest-national-park-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/hainan-tropical-rainforest-national-park/hainan-tropical-rainforest-national-park-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="青海可可西里 hoh xil   gu0427 cc0 hoh-xil">
+  <a class="card__media" href="https://nature.guobao.org/hoh-xil/" aria-label="青海可可西里">
+    <img src="/images/nature/hoh-xil/hoh-xil-commons-w800.webp" alt="青海可可西里 — Hoh Xil" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">青海可可西里</h2>
+    <p class="card__title-en">Hoh Xil</p>
+    
+    <p class="card__meta">Gu0427 · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/hoh-xil/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/hoh-xil/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B1%9F%E6%BA%90%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD-%E9%9D%92%E6%B5%B7%E5%8F%AF%E5%8F%AF%E8%A5%BF%E9%87%8C%E4%B8%96%E7%95%8C%E9%81%97%E4%BA%A7%E7%A2%91.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/hoh-xil/hoh-xil-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/hoh-xil/hoh-xil-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/hoh-xil/hoh-xil-commons-w986.webp" download target="_blank" rel="noopener">986w WebP</a><a href="/images/nature/hoh-xil/hoh-xil-commons.jpg" download target="_blank" rel="noopener">原图 986×739</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="黄帝手植柏 huangdi hand-planted cypress   cncs cc by-sa 4.0 huangdi-hand-cypress">
+  <a class="card__media" href="https://nature.guobao.org/huangdi-hand-cypress/" aria-label="黄帝手植柏">
+    <img src="/images/nature/huangdi-hand-cypress/huangdi-hand-cypress-commons-w800.webp" alt="黄帝手植柏 — Huangdi Hand-Planted Cypress" width="800" height="415" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">黄帝手植柏</h2>
+    <p class="card__title-en">Huangdi Hand-Planted Cypress</p>
+    
+    <p class="card__meta">cncs · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/huangdi-hand-cypress/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/huangdi-hand-cypress/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:B-Tomb_of_Emperor_Huangdi_in_Shaanxi.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/huangdi-hand-cypress/huangdi-hand-cypress-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/huangdi-hand-cypress/huangdi-hand-cypress-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/huangdi-hand-cypress/huangdi-hand-cypress-commons-w1000.webp" download target="_blank" rel="noopener">1000w WebP</a><a href="/images/nature/huangdi-hand-cypress/huangdi-hand-cypress-commons.jpg" download target="_blank" rel="noopener">原图 1000×519</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="黄龙风景名胜区 huanglong scenic area   chensiyuan cc by-sa 4.0 huanglong-scenic-area">
+  <a class="card__media" href="https://nature.guobao.org/huanglong-scenic-area/" aria-label="黄龙风景名胜区">
+    <img src="/images/nature/huanglong-scenic-area/huanglong-scenic-area-commons-w800.webp" alt="黄龙风景名胜区 — Huanglong Scenic Area" width="800" height="458" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">黄龙风景名胜区</h2>
+    <p class="card__title-en">Huanglong Scenic Area</p>
+    
+    <p class="card__meta">Chensiyuan · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/huanglong-scenic-area/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/huanglong-scenic-area/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:1_huanglong_aerial_pano_2023.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/huanglong-scenic-area/huanglong-scenic-area-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/huanglong-scenic-area/huanglong-scenic-area-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/huanglong-scenic-area/huanglong-scenic-area-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/huanglong-scenic-area/huanglong-scenic-area-commons.jpg" download target="_blank" rel="noopener">原图 1920×1100</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="黄山迎客松 huangshan yingke pine   tiger@西北 cc by-sa 3.0 huangshan-guest-welcoming-pine">
+  <a class="card__media" href="https://nature.guobao.org/huangshan-guest-welcoming-pine/" aria-label="黄山迎客松">
+    <img src="/images/nature/huangshan-guest-welcoming-pine/huangshan-guest-welcoming-pine-commons-w800.webp" alt="黄山迎客松 — Huangshan Yingke Pine" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">黄山迎客松</h2>
+    <p class="card__title-en">Huangshan Yingke Pine</p>
+    
+    <p class="card__meta">Tiger@西北 · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/huangshan-guest-welcoming-pine/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/huangshan-guest-welcoming-pine/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD_%E9%BB%84%E5%B1%B1_-_%E8%BF%8E%E5%AE%A2%E6%9D%BE%E6%97%81%E7%9A%84%E7%9F%B3%E6%96%87%26%E9%A2%98%E5%AD%97_-_panoramio.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/huangshan-guest-welcoming-pine/huangshan-guest-welcoming-pine-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/huangshan-guest-welcoming-pine/huangshan-guest-welcoming-pine-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/huangshan-guest-welcoming-pine/huangshan-guest-welcoming-pine-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/huangshan-guest-welcoming-pine/huangshan-guest-welcoming-pine-commons.jpg" download target="_blank" rel="noopener">原图 1600×1200</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="晋祠周柏 jinci zhou cypress   unknown authorunknown author public domain jinci-zhou-cypress">
+  <a class="card__media" href="https://nature.guobao.org/jinci-zhou-cypress/" aria-label="晋祠周柏">
+    <img src="/images/nature/jinci-zhou-cypress/jinci-zhou-cypress-commons-w800.webp" alt="晋祠周柏 — Jinci Zhou Cypress" width="800" height="1058" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">晋祠周柏</h2>
+    <p class="card__title-en">Jinci Zhou Cypress</p>
+    
+    <p class="card__meta">Unknown authorUnknown author · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener license">Public domain</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/jinci-zhou-cypress/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/jinci-zhou-cypress/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%8E%9F%C2%B7%E6%99%8B%E7%A5%A0%E5%91%A8%E6%9F%8F.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/jinci-zhou-cypress/jinci-zhou-cypress-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/jinci-zhou-cypress/jinci-zhou-cypress-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/jinci-zhou-cypress/jinci-zhou-cypress-commons-w1586.webp" download target="_blank" rel="noopener">1586w WebP</a><a href="/images/nature/jinci-zhou-cypress/jinci-zhou-cypress-commons.jpg" download target="_blank" rel="noopener">原图 1586×2098</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="重庆金佛山 jinfoshan   nyx ning cc by-sa 3.0 jinfoshan">
+  <a class="card__media" href="https://nature.guobao.org/jinfoshan/" aria-label="重庆金佛山">
+    <img src="/images/nature/jinfoshan/jinfoshan-commons-w800.webp" alt="重庆金佛山 — Jinfoshan" width="800" height="450" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">重庆金佛山</h2>
+    <p class="card__title-en">Jinfoshan</p>
+    
+    <p class="card__meta">Nyx Ning · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/jinfoshan/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/jinfoshan/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86_%E9%87%91%E4%BD%9B%E5%B1%B1_%E8%8A%A6%E8%8A%B1_-_panoramio.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/jinfoshan/jinfoshan-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/jinfoshan/jinfoshan-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/jinfoshan/jinfoshan-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/jinfoshan/jinfoshan-commons.jpg" download target="_blank" rel="noopener">原图 1920×1080</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="九寨沟风景名胜区 jiuzhaigou valley   chensiyuan cc by-sa 4.0 jiuzhaigou-valley">
+  <a class="card__media" href="https://nature.guobao.org/jiuzhaigou-valley/" aria-label="九寨沟风景名胜区">
+    <img src="/images/nature/jiuzhaigou-valley/jiuzhaigou-valley-commons-w800.webp" alt="九寨沟风景名胜区 — Jiuzhaigou Valley" width="800" height="532" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">九寨沟风景名胜区</h2>
+    <p class="card__title-en">Jiuzhaigou Valley</p>
+    
+    <p class="card__meta">Chensiyuan · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/jiuzhaigou-valley/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/jiuzhaigou-valley/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/jiuzhaigou-valley/jiuzhaigou-valley-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/jiuzhaigou-valley/jiuzhaigou-valley-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/jiuzhaigou-valley/jiuzhaigou-valley-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/jiuzhaigou-valley/jiuzhaigou-valley-commons.jpg" download target="_blank" rel="noopener">原图 1920×1277</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="西藏珠穆朗玛 mount qomolangma   rdevany cc by-sa 3.0 mount-qomolangma">
+  <a class="card__media" href="https://nature.guobao.org/mount-qomolangma/" aria-label="西藏珠穆朗玛">
+    <img src="/images/nature/mount-qomolangma/mount-qomolangma-commons-w800.webp" alt="西藏珠穆朗玛 — Mount Qomolangma" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">西藏珠穆朗玛</h2>
+    <p class="card__title-en">Mount Qomolangma</p>
+    
+    <p class="card__meta">Rdevany · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/mount-qomolangma/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/mount-qomolangma/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/mount-qomolangma/mount-qomolangma-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/mount-qomolangma/mount-qomolangma-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/mount-qomolangma/mount-qomolangma-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/mount-qomolangma/mount-qomolangma-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="江西三清山 mount sanqing   xiquinhosilva cc by 2.0 mount-sanqing">
+  <a class="card__media" href="https://nature.guobao.org/mount-sanqing/" aria-label="江西三清山">
+    <img src="/images/nature/mount-sanqing/mount-sanqing-commons-w800.webp" alt="江西三清山 — Mount Sanqing" width="800" height="1200" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">江西三清山</h2>
+    <p class="card__title-en">Mount Sanqing</p>
+    
+    <p class="card__meta">xiquinhosilva · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/mount-sanqing/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/mount-sanqing/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:19194-SanQingShan_(46786622272).jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/mount-sanqing/mount-sanqing-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/mount-sanqing/mount-sanqing-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/mount-sanqing/mount-sanqing-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/mount-sanqing/mount-sanqing-commons.jpg" download target="_blank" rel="noopener">原图 1920×2880</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="福建武夷山 mount wuyi   lhy123456 cc by-sa 4.0 mount-wuyi">
+  <a class="card__media" href="https://nature.guobao.org/mount-wuyi/" aria-label="福建武夷山">
+    <img src="/images/nature/mount-wuyi/mount-wuyi-commons-w800.webp" alt="福建武夷山 — Mount Wuyi" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">福建武夷山</h2>
+    <p class="card__title-en">Mount Wuyi</p>
+    
+    <p class="card__meta">Lhy123456 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/mount-wuyi/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/mount-wuyi/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%BB%BA%E6%AD%A6%E5%A4%B7%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%E5%86%85%E7%9A%84%E5%B7%B4%E5%A3%AB%EF%BC%8820200725%EF%BC%89.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/mount-wuyi/mount-wuyi-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/mount-wuyi/mount-wuyi-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/mount-wuyi/mount-wuyi-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/mount-wuyi/mount-wuyi-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="普氏野马 przewalski's horse   claudia feh cc by-sa 4.0 przewalski-s-horse">
+  <a class="card__media" href="https://nature.guobao.org/przewalski-s-horse/" aria-label="普氏野马">
+    <img src="/images/nature/przewalski-s-horse/przewalski-s-horse-commons-w691.webp" alt="普氏野马 — Przewalski's Horse" width="691" height="681" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">普氏野马</h2>
+    <p class="card__title-en">Przewalski's Horse</p>
+    
+    <p class="card__meta">Claudia Feh · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/przewalski-s-horse/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/przewalski-s-horse/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Przewalskis_horse_02.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/przewalski-s-horse/przewalski-s-horse-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/przewalski-s-horse/przewalski-s-horse-commons-w691.webp" download target="_blank" rel="noopener">691w WebP</a><a href="/images/nature/przewalski-s-horse/przewalski-s-horse-commons.jpg" download target="_blank" rel="noopener">原图 691×681</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="三江源国家公园 sanjiangyuan national park   liuxingy cc by-sa 4.0 sanjiangyuan-national-park">
+  <a class="card__media" href="https://nature.guobao.org/sanjiangyuan-national-park/" aria-label="三江源国家公园">
+    <img src="/images/nature/sanjiangyuan-national-park/sanjiangyuan-national-park-commons-w800.webp" alt="三江源国家公园 — Sanjiangyuan National Park" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">三江源国家公园</h2>
+    <p class="card__title-en">Sanjiangyuan National Park</p>
+    
+    <p class="card__meta">Liuxingy · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/sanjiangyuan-national-park/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/sanjiangyuan-national-park/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E6%A0%BC%E5%B0%94%E6%9C%A8_%E5%9C%A8%E6%98%86%E4%BB%91%E5%B1%B1%E5%8F%A3%E6%9C%9B%E5%90%91109%E5%9B%BD%E9%81%93%E4%B8%8E%E5%8F%AF%E5%8F%AF%E8%A5%BF%E9%87%8C.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/sanjiangyuan-national-park/sanjiangyuan-national-park-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/sanjiangyuan-national-park/sanjiangyuan-national-park-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/sanjiangyuan-national-park/sanjiangyuan-national-park-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/sanjiangyuan-national-park/sanjiangyuan-national-park-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="神农架古银杏 shennongjia ancient ginkgo   rheins cc by 3.0 shennongjia-ancient-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/shennongjia-ancient-ginkgo/" aria-label="神农架古银杏">
+    <img src="/images/nature/shennongjia-ancient-ginkgo/shennongjia-ancient-ginkgo-commons-w800.webp" alt="神农架古银杏 — Shennongjia Ancient Ginkgo" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">神农架古银杏</h2>
+    <p class="card__title-en">Shennongjia Ancient Ginkgo</p>
+    
+    <p class="card__meta">rheins · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener license">CC BY 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/shennongjia-ancient-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/shennongjia-ancient-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E9%93%B6%E6%9D%8F%E6%A0%91_-_Ancient_Ginkgo_-_2010.11_-_panoramio.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/shennongjia-ancient-ginkgo/shennongjia-ancient-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/shennongjia-ancient-ginkgo/shennongjia-ancient-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/shennongjia-ancient-ginkgo/shennongjia-ancient-ginkgo-commons-w1036.webp" download target="_blank" rel="noopener">1036w WebP</a><a href="/images/nature/shennongjia-ancient-ginkgo/shennongjia-ancient-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1036×777</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="湖北神农架 shennongjia   user:vmenkov cc by-sa 3.0 shennongjia">
+  <a class="card__media" href="https://nature.guobao.org/shennongjia/" aria-label="湖北神农架">
+    <img src="/images/nature/shennongjia/shennongjia-commons-w800.webp" alt="湖北神农架 — Shennongjia" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">湖北神农架</h2>
+    <p class="card__title-en">Shennongjia</p>
+    
+    <p class="card__meta">User:Vmenkov · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/shennongjia/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/shennongjia/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:VM_5318_Muyu_Town.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/shennongjia/shennongjia-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/shennongjia/shennongjia-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/shennongjia/shennongjia-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/shennongjia/shennongjia-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="白鹤 siberian crane   a dim light chaser cc by 4.0 siberian-crane">
+  <a class="card__media" href="https://nature.guobao.org/siberian-crane/" aria-label="白鹤">
+    <img src="/images/nature/siberian-crane/siberian-crane-commons-w800.webp" alt="白鹤 — Siberian Crane" width="800" height="1067" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">白鹤</h2>
+    <p class="card__title-en">Siberian Crane</p>
+    
+    <p class="card__meta">A Dim Light Chaser · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/siberian-crane/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/siberian-crane/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Full-body_Portrait_of_an_Adult_Siberian_Crane_at_Poyang_Lake.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/siberian-crane/siberian-crane-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/siberian-crane/siberian-crane-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/siberian-crane/siberian-crane-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/siberian-crane/siberian-crane-commons.jpg" download target="_blank" rel="noopener">原图 1920×2561</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="中国南方喀斯特 south china karst   xiquinhosilva cc by 2.0 south-china-karst">
+  <a class="card__media" href="https://nature.guobao.org/south-china-karst/" aria-label="中国南方喀斯特">
+    <img src="/images/nature/south-china-karst/south-china-karst-commons-w800.webp" alt="中国南方喀斯特 — South China Karst" width="800" height="534" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">中国南方喀斯特</h2>
+    <p class="card__title-en">South China Karst</p>
+    
+    <p class="card__meta">xiquinhosilva · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/south-china-karst/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/south-china-karst/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Shilin,_Yunnan_24740.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/south-china-karst/south-china-karst-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/south-china-karst/south-china-karst-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/south-china-karst/south-china-karst-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/south-china-karst/south-china-karst-commons.jpg" download target="_blank" rel="noopener">原图 1920×1282</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="天台山国清寺隋梅 tiantai sui plum   janus.y cc by-sa 4.0 tiantai-sui-plum">
+  <a class="card__media" href="https://nature.guobao.org/tiantai-sui-plum/" aria-label="天台山国清寺隋梅">
+    <img src="/images/nature/tiantai-sui-plum/tiantai-sui-plum-commons-w800.webp" alt="天台山国清寺隋梅 — Tiantai Sui Plum" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">天台山国清寺隋梅</h2>
+    <p class="card__title-en">Tiantai Sui Plum</p>
+    
+    <p class="card__meta">Janus.Y · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/tiantai-sui-plum/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/tiantai-sui-plum/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%8F%B0%E5%B1%B1%E5%9B%BD%E6%B8%85%E5%AF%BA%E9%9A%8B%E6%A2%85_05.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/tiantai-sui-plum/tiantai-sui-plum-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/tiantai-sui-plum/tiantai-sui-plum-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/tiantai-sui-plum/tiantai-sui-plum-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/tiantai-sui-plum/tiantai-sui-plum-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="藏野驴 tibetan wild ass   j. patrick fischer cc by-sa 3.0 tibetan-wild-ass">
+  <a class="card__media" href="https://nature.guobao.org/tibetan-wild-ass/" aria-label="藏野驴">
+    <img src="/images/nature/tibetan-wild-ass/tibetan-wild-ass-commons-w800.webp" alt="藏野驴 — Tibetan Wild Ass" width="800" height="586" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">藏野驴</h2>
+    <p class="card__title-en">Tibetan Wild Ass</p>
+    
+    <p class="card__meta">J. Patrick Fischer · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/tibetan-wild-ass/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/tibetan-wild-ass/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Kiang_in_Hellabrunn.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/tibetan-wild-ass/tibetan-wild-ass-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/tibetan-wild-ass/tibetan-wild-ass-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/tibetan-wild-ass/tibetan-wild-ass-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/tibetan-wild-ass/tibetan-wild-ass-commons.jpg" download target="_blank" rel="noopener">原图 1920×1406</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="白头叶猴 white-headed langur   alonishoneth cc by-sa 4.0 white-headed-langur">
+  <a class="card__media" href="https://nature.guobao.org/white-headed-langur/" aria-label="白头叶猴">
+    <img src="/images/nature/white-headed-langur/white-headed-langur-commons-w800.webp" alt="白头叶猴 — White-headed Langur" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">白头叶猴</h2>
+    <p class="card__title-en">White-headed Langur</p>
+    
+    <p class="card__meta">ALOnIShOnETH · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/white-headed-langur/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/white-headed-langur/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Cat_Ba_Langur_9.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/white-headed-langur/white-headed-langur-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/white-headed-langur/white-headed-langur-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/white-headed-langur/white-headed-langur-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/white-headed-langur/white-headed-langur-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="白唇鹿 white-lipped deer   fanghong cc by-sa 3.0 white-lipped-deer">
+  <a class="card__media" href="https://nature.guobao.org/white-lipped-deer/" aria-label="白唇鹿">
+    <img src="/images/nature/white-lipped-deer/white-lipped-deer-commons-w800.webp" alt="白唇鹿 — White-lipped Deer" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">白唇鹿</h2>
+    <p class="card__title-en">White-lipped Deer</p>
+    
+    <p class="card__meta">Fanghong · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/white-lipped-deer/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/white-lipped-deer/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:CervusAlbirostris2.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/white-lipped-deer/white-lipped-deer-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/white-lipped-deer/white-lipped-deer-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/white-lipped-deer/white-lipped-deer-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/white-lipped-deer/white-lipped-deer-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="野牦牛 wild yak   jim, the photographer cc by 2.0 wild-yak">
+  <a class="card__media" href="https://nature.guobao.org/wild-yak/" aria-label="野牦牛">
+    <img src="/images/nature/wild-yak/wild-yak-commons-w800.webp" alt="野牦牛 — Wild Yak" width="800" height="550" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">野牦牛</h2>
+    <p class="card__title-en">Wild Yak</p>
+    
+    <p class="card__meta">Jim, the Photographer · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/wild-yak/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/wild-yak/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Wild_Yak_Stuffed.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/wild-yak/wild-yak-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/wild-yak/wild-yak-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/wild-yak/wild-yak-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/wild-yak/wild-yak-commons.jpg" download target="_blank" rel="noopener">原图 1920×1320</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="武陵源风景名胜区 wulingyuan   chensiyuan cc by-sa 4.0 wulingyuan">
+  <a class="card__media" href="https://nature.guobao.org/wulingyuan/" aria-label="武陵源风景名胜区">
+    <img src="/images/nature/wulingyuan/wulingyuan-commons-w800.webp" alt="武陵源风景名胜区 — Wulingyuan" width="800" height="405" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">武陵源风景名胜区</h2>
+    <p class="card__title-en">Wulingyuan</p>
+    
+    <p class="card__meta">chensiyuan · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/wulingyuan/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/wulingyuan/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/wulingyuan/wulingyuan-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/wulingyuan/wulingyuan-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/wulingyuan/wulingyuan-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/wulingyuan/wulingyuan-commons.jpg" download target="_blank" rel="noopener">原图 1920×971</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="西安古观音禅寺银杏 xi'an guanyin ginkgo   liuxingy cc by-sa 4.0 xian-guanyin-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/xian-guanyin-ginkgo/" aria-label="西安古观音禅寺银杏">
+    <img src="/images/nature/xian-guanyin-ginkgo/xian-guanyin-ginkgo-commons-w800.webp" alt="西安古观音禅寺银杏 — Xi'an Guanyin Ginkgo" width="800" height="1067" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">西安古观音禅寺银杏</h2>
+    <p class="card__title-en">Xi'an Guanyin Ginkgo</p>
+    
+    <p class="card__meta">Liuxingy · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/xian-guanyin-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/xian-guanyin-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E9%95%BF%E5%AE%89_%E5%8F%A4%E8%A7%82%E9%9F%B3%E7%A6%85%E5%AF%BA%E5%8D%83%E5%B9%B4%E5%8F%A4%E6%A0%91_03.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/xian-guanyin-ginkgo/xian-guanyin-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/xian-guanyin-ginkgo/xian-guanyin-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/xian-guanyin-ginkgo/xian-guanyin-ginkgo-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/xian-guanyin-ginkgo/xian-guanyin-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1920×2560</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="阳朔大榕树 yangshuo big banyan   pq77wd cc by-sa 4.0 yangshuo-big-banyan">
+  <a class="card__media" href="https://nature.guobao.org/yangshuo-big-banyan/" aria-label="阳朔大榕树">
+    <img src="/images/nature/yangshuo-big-banyan/yangshuo-big-banyan-commons-w800.webp" alt="阳朔大榕树 — Yangshuo Big Banyan" width="800" height="450" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">阳朔大榕树</h2>
+    <p class="card__title-en">Yangshuo Big Banyan</p>
+    
+    <p class="card__meta">PQ77wd · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/yangshuo-big-banyan/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/yangshuo-big-banyan/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Main_Gate_for_Big_Banyan_Tree_in_Yangshuo.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/yangshuo-big-banyan/yangshuo-big-banyan-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/yangshuo-big-banyan/yangshuo-big-banyan-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/yangshuo-big-banyan/yangshuo-big-banyan-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/yangshuo-big-banyan/yangshuo-big-banyan-commons.jpg" download target="_blank" rel="noopener">原图 1920×1080</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="长江江豚 yangtze finless porpoise   huangdan2060 cc by 3.0 yangtze-finless-porpoise">
+  <a class="card__media" href="https://nature.guobao.org/yangtze-finless-porpoise/" aria-label="长江江豚">
+    <img src="/images/nature/yangtze-finless-porpoise/yangtze-finless-porpoise-commons-w800.webp" alt="长江江豚 — Yangtze Finless Porpoise" width="800" height="1093" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">长江江豚</h2>
+    <p class="card__title-en">Yangtze Finless Porpoise</p>
+    
+    <p class="card__meta">Huangdan2060 · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener license">CC BY 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/yangtze-finless-porpoise/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/yangtze-finless-porpoise/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Yangtze_finless_porpoise,_10_November_2006.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/yangtze-finless-porpoise/yangtze-finless-porpoise-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/yangtze-finless-porpoise/yangtze-finless-porpoise-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/yangtze-finless-porpoise/yangtze-finless-porpoise-commons-w1547.webp" download target="_blank" rel="noopener">1547w WebP</a><a href="/images/nature/yangtze-finless-porpoise/yangtze-finless-porpoise-commons.jpg" download target="_blank" rel="noopener">原图 1547×2114</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="滇金丝猴 yunnan snub-nosed monkey   rod waddington from kergunyah, australia cc by-sa 2.0 yunnan-snub-nosed-monkey">
+  <a class="card__media" href="https://nature.guobao.org/yunnan-snub-nosed-monkey/" aria-label="滇金丝猴">
+    <img src="/images/nature/yunnan-snub-nosed-monkey/yunnan-snub-nosed-monkey-commons-w800.webp" alt="滇金丝猴 — Yunnan Snub-nosed Monkey" width="800" height="620" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">滇金丝猴</h2>
+    <p class="card__title-en">Yunnan Snub-nosed Monkey</p>
+    
+    <p class="card__meta">Rod Waddington from Kergunyah, Australia · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/yunnan-snub-nosed-monkey/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/yunnan-snub-nosed-monkey/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Black_Snub-nosed_Monkey_(44489823001).jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/yunnan-snub-nosed-monkey/yunnan-snub-nosed-monkey-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/yunnan-snub-nosed-monkey/yunnan-snub-nosed-monkey-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/yunnan-snub-nosed-monkey/yunnan-snub-nosed-monkey-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/yunnan-snub-nosed-monkey/yunnan-snub-nosed-monkey-commons.jpg" download target="_blank" rel="noopener">原图 1920×1489</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="河南云台山 yuntai mountain   gary todd cc0 yuntai-mountain">
+  <a class="card__media" href="https://nature.guobao.org/yuntai-mountain/" aria-label="河南云台山">
+    <img src="/images/nature/yuntai-mountain/yuntai-mountain-commons-w800.webp" alt="河南云台山 — Yuntai Mountain" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    
+    <h2 class="card__title">河南云台山</h2>
+    <p class="card__title-en">Yuntai Mountain</p>
+    
+    <p class="card__meta">Gary Todd · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/yuntai-mountain/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/yuntai-mountain/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:2009_Yuntai_Shan_19.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/yuntai-mountain/yuntai-mountain-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/yuntai-mountain/yuntai-mountain-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/yuntai-mountain/yuntai-mountain-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/yuntai-mountain/yuntai-mountain-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="珙桐 dove tree   dietmar rabich cc by-sa 4.0 dove-tree">
+  <a class="card__media" href="https://nature.guobao.org/dove-tree/" aria-label="珙桐">
+    <img src="/images/nature/dove-tree/dove-tree-commons-w800.webp" alt="珙桐 — Dove Tree" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">珙桐</h2>
+    <p class="card__title-en">Dove Tree</p>
+    
+    <p class="card__meta">Dietmar Rabich · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/dove-tree/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/dove-tree/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/dove-tree/dove-tree-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/dove-tree/dove-tree-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/dove-tree/dove-tree-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/dove-tree/dove-tree-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="额济纳胡杨王 ejina populus euphratica king   dietmar rabich cc by-sa 4.0 ejin-huyang-king">
+  <a class="card__media" href="https://nature.guobao.org/ejin-huyang-king/" aria-label="额济纳胡杨王">
+    <img src="/images/nature/ejin-huyang-king/ejin-huyang-king-commons-w800.webp" alt="额济纳胡杨王 — Ejina Populus Euphratica King" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">额济纳胡杨王</h2>
+    <p class="card__title-en">Ejina Populus Euphratica King</p>
+    
+    <p class="card__meta">Dietmar Rabich · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/ejin-huyang-king/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/ejin-huyang-king/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1546.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/ejin-huyang-king/ejin-huyang-king-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/ejin-huyang-king/ejin-huyang-king-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/ejin-huyang-king/ejin-huyang-king-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/ejin-huyang-king/ejin-huyang-king-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="凤庆香竹箐古茶树王 fengqing xiangzhuqing tea king   david lienemann public domain fengqing-tea-king">
+  <a class="card__media" href="https://nature.guobao.org/fengqing-tea-king/" aria-label="凤庆香竹箐古茶树王">
+    <img src="/images/nature/fengqing-tea-king/fengqing-tea-king-commons-w800.webp" alt="凤庆香竹箐古茶树王 — Fengqing Xiangzhuqing Tea King" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">凤庆香竹箐古茶树王</h2>
+    <p class="card__title-en">Fengqing Xiangzhuqing Tea King</p>
+    
+    <p class="card__meta">David Lienemann · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener license">Public domain</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/fengqing-tea-king/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/fengqing-tea-king/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Joe_Biden_visits_China,_August_2011_15.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/fengqing-tea-king/fengqing-tea-king-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/fengqing-tea-king/fengqing-tea-king-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/fengqing-tea-king/fengqing-tea-king-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/fengqing-tea-king/fengqing-tea-king-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="广州中山纪念堂木棉王 guangzhou kapok king   vyacheslav argenberg cc by 4.0 guangzhou-kapok">
+  <a class="card__media" href="https://nature.guobao.org/guangzhou-kapok/" aria-label="广州中山纪念堂木棉王">
+    <img src="/images/nature/guangzhou-kapok/guangzhou-kapok-commons-w800.webp" alt="广州中山纪念堂木棉王 — Guangzhou Kapok King" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">广州中山纪念堂木棉王</h2>
+    <p class="card__title-en">Guangzhou Kapok King</p>
+    
+    <p class="card__meta">Vyacheslav Argenberg · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/guangzhou-kapok/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/guangzhou-kapok/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Mountains_in_snow,_Mountain_lake,_Chola_Valley,_Nepal,_Himalayas.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/guangzhou-kapok/guangzhou-kapok-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/guangzhou-kapok/guangzhou-kapok-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/guangzhou-kapok/guangzhou-kapok-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/guangzhou-kapok/guangzhou-kapok-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="海南长臂猿 hainan gibbon   bintameri cc by-sa 4.0 hainan-gibbon">
+  <a class="card__media" href="https://nature.guobao.org/hainan-gibbon/" aria-label="海南长臂猿">
+    <img src="/images/nature/hainan-gibbon/hainan-gibbon-commons-w800.webp" alt="海南长臂猿 — Hainan Gibbon" width="800" height="443" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">海南长臂猿</h2>
+    <p class="card__title-en">Hainan Gibbon</p>
+    
+    <p class="card__meta">BintaMeri · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/hainan-gibbon/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/hainan-gibbon/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Family_relationship_tree_of_19_dynasties_in_ancient_Egypt.png" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/hainan-gibbon/hainan-gibbon-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/hainan-gibbon/hainan-gibbon-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/hainan-gibbon/hainan-gibbon-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/hainan-gibbon/hainan-gibbon-commons.png" download target="_blank" rel="noopener">原图 1610×891</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="九华山凤凰松 jiuhuashan phoenix pine   radomianin cc by-sa 4.0 jiuhuashan-phoenix-pine">
+  <a class="card__media" href="https://nature.guobao.org/jiuhuashan-phoenix-pine/" aria-label="九华山凤凰松">
+    <img src="/images/nature/jiuhuashan-phoenix-pine/jiuhuashan-phoenix-pine-commons-w800.webp" alt="九华山凤凰松 — Jiuhuashan Phoenix Pine" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">九华山凤凰松</h2>
+    <p class="card__title-en">Jiuhuashan Phoenix Pine</p>
+    
+    <p class="card__meta">Radomianin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/jiuhuashan-phoenix-pine/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/jiuhuashan-phoenix-pine/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Pine_log_cross-sections,_Teutendorf,_2016-09-17.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/jiuhuashan-phoenix-pine/jiuhuashan-phoenix-pine-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/jiuhuashan-phoenix-pine/jiuhuashan-phoenix-pine-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/jiuhuashan-phoenix-pine/jiuhuashan-phoenix-pine-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/jiuhuashan-phoenix-pine/jiuhuashan-phoenix-pine-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="蓟州盘山迎客松 jizhou panshan yingke pine   philip halling cc by-sa 2.0 jizhou-panshan-pine">
+  <a class="card__media" href="https://nature.guobao.org/jizhou-panshan-pine/" aria-label="蓟州盘山迎客松">
+    <img src="/images/nature/jizhou-panshan-pine/jizhou-panshan-pine-commons-w800.webp" alt="蓟州盘山迎客松 — Jizhou Panshan Yingke Pine" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">蓟州盘山迎客松</h2>
+    <p class="card__title-en">Jizhou Panshan Yingke Pine</p>
+    
+    <p class="card__meta">Philip Halling · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/jizhou-panshan-pine/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/jizhou-panshan-pine/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Pine_trees_beside_the_Chinese_Bridge_-_geograph.org.uk_-_5019782.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/jizhou-panshan-pine/jizhou-panshan-pine-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/jizhou-panshan-pine/jizhou-panshan-pine-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/jizhou-panshan-pine/jizhou-panshan-pine-commons-w1024.webp" download target="_blank" rel="noopener">1024w WebP</a><a href="/images/nature/jizhou-panshan-pine/jizhou-panshan-pine-commons.jpg" download target="_blank" rel="noopener">原图 1024×768</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="昆明黑龙潭唐梅 kunming tang plum   xu wei public domain kunming-tang-plum">
+  <a class="card__media" href="https://nature.guobao.org/kunming-tang-plum/" aria-label="昆明黑龙潭唐梅">
+    <img src="/images/nature/kunming-tang-plum/kunming-tang-plum-commons-w800.webp" alt="昆明黑龙潭唐梅 — Kunming Tang Plum" width="800" height="52" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">昆明黑龙潭唐梅</h2>
+    <p class="card__title-en">Kunming Tang Plum</p>
+    
+    <p class="card__meta">Xu Wei · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener license">Public domain</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/kunming-tang-plum/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/kunming-tang-plum/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%B8%AD_%E8%8A%B1%E5%8D%89%E5%9B%BE%E5%8D%B7.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/kunming-tang-plum/kunming-tang-plum-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/kunming-tang-plum/kunming-tang-plum-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/kunming-tang-plum/kunming-tang-plum-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/kunming-tang-plum/kunming-tang-plum-commons.jpg" download target="_blank" rel="noopener">原图 1920×125</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="乐陵千年枣树王 laoling jujube king   tiadmeaeypm cc0 laoling-jujube-king">
+  <a class="card__media" href="https://nature.guobao.org/laoling-jujube-king/" aria-label="乐陵千年枣树王">
+    <img src="/images/nature/laoling-jujube-king/laoling-jujube-king-commons-w800.webp" alt="乐陵千年枣树王 — Laoling Jujube King" width="800" height="1067" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">乐陵千年枣树王</h2>
+    <p class="card__title-en">Laoling Jujube King</p>
+    
+    <p class="card__meta">TIADMEAEYPM · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/laoling-jujube-king/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/laoling-jujube-king/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_JiHua_18_Ganli_Road_Gankeng_Ancient_Town_Chinese_entrance_gate_April_2025_R12S_02.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/laoling-jujube-king/laoling-jujube-king-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/laoling-jujube-king/laoling-jujube-king-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/laoling-jujube-king/laoling-jujube-king-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/laoling-jujube-king/laoling-jujube-king-commons.jpg" download target="_blank" rel="noopener">原图 1920×2560</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="南京灵谷寺古银杏 nanjing linggu temple ginkgo   rhododendrites cc by-sa 4.0 linggu-temple-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/linggu-temple-ginkgo/" aria-label="南京灵谷寺古银杏">
+    <img src="/images/nature/linggu-temple-ginkgo/linggu-temple-ginkgo-commons-w800.webp" alt="南京灵谷寺古银杏 — Nanjing Linggu Temple Ginkgo" width="800" height="918" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">南京灵谷寺古银杏</h2>
+    <p class="card__title-en">Nanjing Linggu Temple Ginkgo</p>
+    
+    <p class="card__meta">Rhododendrites · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/linggu-temple-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/linggu-temple-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ginkgo_tree_in_Green-Wood_Cemetery_(23299p).jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/linggu-temple-ginkgo/linggu-temple-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/linggu-temple-ginkgo/linggu-temple-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/linggu-temple-ginkgo/linggu-temple-ginkgo-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/linggu-temple-ginkgo/linggu-temple-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1920×2204</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="林芝柏树王 nyingchi cypress king   vincent van gogh public domain linzhi-cypress-king">
+  <a class="card__media" href="https://nature.guobao.org/linzhi-cypress-king/" aria-label="林芝柏树王">
+    <img src="/images/nature/linzhi-cypress-king/linzhi-cypress-king-commons-w800.webp" alt="林芝柏树王 — Nyingchi Cypress King" width="800" height="633" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">林芝柏树王</h2>
+    <p class="card__title-en">Nyingchi Cypress King</p>
+    
+    <p class="card__meta">Vincent van Gogh · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener license">Public domain</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/linzhi-cypress-king/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/linzhi-cypress-king/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/linzhi-cypress-king/linzhi-cypress-king-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/linzhi-cypress-king/linzhi-cypress-king-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/linzhi-cypress-king/linzhi-cypress-king-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/linzhi-cypress-king/linzhi-cypress-king-commons.jpg" download target="_blank" rel="noopener">原图 1920×1520</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="盘州妥乐古银杏王 panxian tuole ginkgo king   philip halling cc by-sa 2.0 panxian-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/panxian-ginkgo/" aria-label="盘州妥乐古银杏王">
+    <img src="/images/nature/panxian-ginkgo/panxian-ginkgo-commons-w768.webp" alt="盘州妥乐古银杏王 — Panxian Tuole Ginkgo King" width="768" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">盘州妥乐古银杏王</h2>
+    <p class="card__title-en">Panxian Tuole Ginkgo King</p>
+    
+    <p class="card__meta">Philip Halling · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/panxian-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/panxian-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:A_ginkgo_tree_-_geograph.org.uk_-_6629928.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/panxian-ginkgo/panxian-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/panxian-ginkgo/panxian-ginkgo-commons-w768.webp" download target="_blank" rel="noopener">768w WebP</a><a href="/images/nature/panxian-ginkgo/panxian-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 768×1024</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="甪直保圣寺古银杏 luzhi baosheng ginkgo   steffen bauer saatpilot cc by 4.0 pizhi-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/pizhi-ginkgo/" aria-label="甪直保圣寺古银杏">
+    <img src="/images/nature/pizhi-ginkgo/pizhi-ginkgo-commons-w800.webp" alt="甪直保圣寺古银杏 — Luzhi Baosheng Ginkgo" width="800" height="1200" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">甪直保圣寺古银杏</h2>
+    <p class="card__title-en">Luzhi Baosheng Ginkgo</p>
+    
+    <p class="card__meta">Steffen Bauer SaatPilot · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/pizhi-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/pizhi-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_(ginkgo),_tree_with_a_spreading_crown_in_a_park_(SaatPilot).jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/pizhi-ginkgo/pizhi-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/pizhi-ginkgo/pizhi-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/pizhi-ginkgo/pizhi-ginkgo-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/pizhi-ginkgo/pizhi-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1920×2880</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="普氏原羚 przewalski's gazelle   tiadmeaeypm cc0 przewalski-s-gazelle">
+  <a class="card__media" href="https://nature.guobao.org/przewalski-s-gazelle/" aria-label="普氏原羚">
+    <img src="/images/nature/przewalski-s-gazelle/przewalski-s-gazelle-commons-w800.webp" alt="普氏原羚 — Przewalski's Gazelle" width="800" height="1067" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">普氏原羚</h2>
+    <p class="card__title-en">Przewalski's Gazelle</p>
+    
+    <p class="card__meta">TIADMEAEYPM · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/przewalski-s-gazelle/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/przewalski-s-gazelle/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_JiHua_18_Ganli_Road_Gankeng_Ancient_Town_flora_n_trees_April_2025_R12S_03.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/przewalski-s-gazelle/przewalski-s-gazelle-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/przewalski-s-gazelle/przewalski-s-gazelle-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/przewalski-s-gazelle/przewalski-s-gazelle-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/przewalski-s-gazelle/przewalski-s-gazelle-commons.jpg" download target="_blank" rel="noopener">原图 1920×2560</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="青城山天师银杏 qingcheng tianshi ginkgo   rhododendrites cc by-sa 4.0 qingcheng-tianshi-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/qingcheng-tianshi-ginkgo/" aria-label="青城山天师银杏">
+    <img src="/images/nature/qingcheng-tianshi-ginkgo/qingcheng-tianshi-ginkgo-commons-w800.webp" alt="青城山天师银杏 — Qingcheng Tianshi Ginkgo" width="800" height="705" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">青城山天师银杏</h2>
+    <p class="card__title-en">Qingcheng Tianshi Ginkgo</p>
+    
+    <p class="card__meta">Rhododendrites · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/qingcheng-tianshi-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/qingcheng-tianshi-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ginkgo_tree_in_Green-Wood_Cemetery_(23307p).jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/qingcheng-tianshi-ginkgo/qingcheng-tianshi-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/qingcheng-tianshi-ginkgo/qingcheng-tianshi-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/qingcheng-tianshi-ginkgo/qingcheng-tianshi-ginkgo-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/qingcheng-tianshi-ginkgo/qingcheng-tianshi-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1920×1692</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="曲阜五柏抱槐 qufu five cypresses embrace locust   zicheng zic cc0 qufu-five-cypresses">
+  <a class="card__media" href="https://nature.guobao.org/qufu-five-cypresses/" aria-label="曲阜五柏抱槐">
+    <img src="/images/nature/qufu-five-cypresses/qufu-five-cypresses-commons-w800.webp" alt="曲阜五柏抱槐 — Qufu Five Cypresses Embrace Locust" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">曲阜五柏抱槐</h2>
+    <p class="card__title-en">Qufu Five Cypresses Embrace Locust</p>
+    
+    <p class="card__meta">Zicheng zic · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/qufu-five-cypresses/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/qufu-five-cypresses/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:%E9%9D%92%E7%94%B0%E6%B8%A9%E6%BA%AA%E9%95%87%E5%8F%A4%E6%A6%95%E6%A0%91.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/qufu-five-cypresses/qufu-five-cypresses-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/qufu-five-cypresses/qufu-five-cypresses-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/qufu-five-cypresses/qufu-five-cypresses-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/qufu-five-cypresses/qufu-five-cypresses-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="卧龙大熊猫栖息地 sichuan giant panda sanctuaries   timothy a. gonsalves cc by-sa 4.0 sichuan-giant-panda-sanctuaries">
+  <a class="card__media" href="https://nature.guobao.org/sichuan-giant-panda-sanctuaries/" aria-label="卧龙大熊猫栖息地">
+    <img src="/images/nature/sichuan-giant-panda-sanctuaries/sichuan-giant-panda-sanctuaries-commons-w800.webp" alt="卧龙大熊猫栖息地 — Sichuan Giant Panda Sanctuaries" width="800" height="533" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">卧龙大熊猫栖息地</h2>
+    <p class="card__title-en">Sichuan Giant Panda Sanctuaries</p>
+    
+    <p class="card__meta">Timothy A. Gonsalves · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/sichuan-giant-panda-sanctuaries/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/sichuan-giant-panda-sanctuaries/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Fields_Hazy_Mountains_Marlimund_Ooty_Nilgiris_Aug25_A7CR_07258.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/sichuan-giant-panda-sanctuaries/sichuan-giant-panda-sanctuaries-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/sichuan-giant-panda-sanctuaries/sichuan-giant-panda-sanctuaries-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/sichuan-giant-panda-sanctuaries/sichuan-giant-panda-sanctuaries-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/sichuan-giant-panda-sanctuaries/sichuan-giant-panda-sanctuaries-commons.jpg" download target="_blank" rel="noopener">原图 1920×1280</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="云南石林 stone forest   tiadmeaeypm cc0 stone-forest">
+  <a class="card__media" href="https://nature.guobao.org/stone-forest/" aria-label="云南石林">
+    <img src="/images/nature/stone-forest/stone-forest-commons-w800.webp" alt="云南石林 — Stone Forest" width="800" height="1067" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">云南石林</h2>
+    <p class="card__title-en">Stone Forest</p>
+    
+    <p class="card__meta">TIADMEAEYPM · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/stone-forest/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/stone-forest/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_JiHua_18_Ganli_Road_Gankeng_Ancient_Town_flora_n_green_leaves_April_2025_R12S_01.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/stone-forest/stone-forest-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/stone-forest/stone-forest-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/stone-forest/stone-forest-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/stone-forest/stone-forest-commons.jpg" download target="_blank" rel="noopener">原图 1920×2560</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="潭柘寺帝王树 tanzhesi emperor ginkgo   tiadmeaeypm cc0 tanzhesi-emperor-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/tanzhesi-emperor-ginkgo/" aria-label="潭柘寺帝王树">
+    <img src="/images/nature/tanzhesi-emperor-ginkgo/tanzhesi-emperor-ginkgo-commons-w800.webp" alt="潭柘寺帝王树 — Tanzhesi Emperor Ginkgo" width="800" height="1067" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">潭柘寺帝王树</h2>
+    <p class="card__title-en">Tanzhesi Emperor Ginkgo</p>
+    
+    <p class="card__meta">TIADMEAEYPM · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener license">CC0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/tanzhesi-emperor-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/tanzhesi-emperor-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_JiHua_18_Ganli_Road_Gankeng_Ancient_Town_flora_n_green_leaves_April_2025_R12S_02.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/tanzhesi-emperor-ginkgo/tanzhesi-emperor-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/tanzhesi-emperor-ginkgo/tanzhesi-emperor-ginkgo-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/tanzhesi-emperor-ginkgo/tanzhesi-emperor-ginkgo-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/tanzhesi-emperor-ginkgo/tanzhesi-emperor-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 1920×2560</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="西天目山古银杏 west tianmu wild ginkgo   paul harrop cc by-sa 2.0 tianmu-wild-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/tianmu-wild-ginkgo/" aria-label="西天目山古银杏">
+    <img src="/images/nature/tianmu-wild-ginkgo/tianmu-wild-ginkgo-commons-w739.webp" alt="西天目山古银杏 — West Tianmu Wild Ginkgo" width="739" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">西天目山古银杏</h2>
+    <p class="card__title-en">West Tianmu Wild Ginkgo</p>
+    
+    <p class="card__meta">Paul Harrop · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/tianmu-wild-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/tianmu-wild-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ginkgo_tree,_Kew_-_geograph.org.uk_-_5982576.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/tianmu-wild-ginkgo/tianmu-wild-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/tianmu-wild-ginkgo/tianmu-wild-ginkgo-commons-w739.webp" download target="_blank" rel="noopener">739w WebP</a><a href="/images/nature/tianmu-wild-ginkgo/tianmu-wild-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 739×1024</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="五台山佛光寺古松 wutai foguang pine   fradonstar cc by-sa 4.0 wutai-foguang-pine">
+  <a class="card__media" href="https://nature.guobao.org/wutai-foguang-pine/" aria-label="五台山佛光寺古松">
+    <img src="/images/nature/wutai-foguang-pine/wutai-foguang-pine-commons-w800.webp" alt="五台山佛光寺古松 — Wutai Foguang Pine" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">五台山佛光寺古松</h2>
+    <p class="card__title-en">Wutai Foguang Pine</p>
+    
+    <p class="card__meta">FradonStar · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/wutai-foguang-pine/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/wutai-foguang-pine/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Chinese_Bulbul_and_Pine_Tree_03.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/wutai-foguang-pine/wutai-foguang-pine-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/wutai-foguang-pine/wutai-foguang-pine-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/wutai-foguang-pine/wutai-foguang-pine-commons-w1600.webp" download target="_blank" rel="noopener">1600w WebP</a><a href="/images/nature/wutai-foguang-pine/wutai-foguang-pine-commons.jpg" download target="_blank" rel="noopener">原图 1920×1440</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="雅安红豆树 ya'an red bean tree   john hill cc by-sa 4.0 yaan-red-bean-tree">
+  <a class="card__media" href="https://nature.guobao.org/yaan-red-bean-tree/" aria-label="雅安红豆树">
+    <img src="/images/nature/yaan-red-bean-tree/yaan-red-bean-tree-commons-w800.webp" alt="雅安红豆树 — Ya'an Red Bean Tree" width="800" height="600" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">雅安红豆树</h2>
+    <p class="card__title-en">Ya'an Red Bean Tree</p>
+    
+    <p class="card__meta">John Hill · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/yaan-red-bean-tree/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/yaan-red-bean-tree/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Oldest_Walnut_tree_in_the_world._Khotan,_Xinjiang.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/yaan-red-bean-tree/yaan-red-bean-tree-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/yaan-red-bean-tree/yaan-red-bean-tree-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/yaan-red-bean-tree/yaan-red-bean-tree-commons-w1024.webp" download target="_blank" rel="noopener">1024w WebP</a><a href="/images/nature/yaan-red-bean-tree/yaan-red-bean-tree-commons.jpg" download target="_blank" rel="noopener">原图 1024×768</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="岳麓山麓山寺古银杏 yuelu lushan temple ginkgo   philip halling cc by-sa 2.0 yuelu-mountain-ginkgo">
+  <a class="card__media" href="https://nature.guobao.org/yuelu-mountain-ginkgo/" aria-label="岳麓山麓山寺古银杏">
+    <img src="/images/nature/yuelu-mountain-ginkgo/yuelu-mountain-ginkgo-commons-w680.webp" alt="岳麓山麓山寺古银杏 — Yuelu Lushan Temple Ginkgo" width="680" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">岳麓山麓山寺古银杏</h2>
+    <p class="card__title-en">Yuelu Lushan Temple Ginkgo</p>
+    
+    <p class="card__meta">Philip Halling · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/yuelu-mountain-ginkgo/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/yuelu-mountain-ginkgo/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ginkgo_tree_-_geograph.org.uk_-_4129105.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/yuelu-mountain-ginkgo/yuelu-mountain-ginkgo-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/yuelu-mountain-ginkgo/yuelu-mountain-ginkgo-commons-w680.webp" download target="_blank" rel="noopener">680w WebP</a><a href="/images/nature/yuelu-mountain-ginkgo/yuelu-mountain-ginkgo-commons.jpg" download target="_blank" rel="noopener">原图 680×1024</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="丽江万朵山茶 lijiang wanyao camellia   flyingtoaster at english wikipedia cc by 3.0 yufeng-mountain-camellia">
+  <a class="card__media" href="https://nature.guobao.org/yufeng-mountain-camellia/" aria-label="丽江万朵山茶">
+    <img src="/images/nature/yufeng-mountain-camellia/yufeng-mountain-camellia-commons-w800.webp" alt="丽江万朵山茶 — Lijiang Wanyao Camellia" width="800" height="972" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">丽江万朵山茶</h2>
+    <p class="card__title-en">Lijiang Wanyao Camellia</p>
+    
+    <p class="card__meta">FlyingToaster at English Wikipedia · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener license">CC BY 3.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/yufeng-mountain-camellia/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/yufeng-mountain-camellia/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ngong_Ping_Tea_House_Demonstration.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/yufeng-mountain-camellia/yufeng-mountain-camellia-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/yufeng-mountain-camellia/yufeng-mountain-camellia-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/yufeng-mountain-camellia/yufeng-mountain-camellia-commons-w1131.webp" download target="_blank" rel="noopener">1131w WebP</a><a href="/images/nature/yufeng-mountain-camellia/yufeng-mountain-camellia-commons.jpg" download target="_blank" rel="noopener">原图 1131×1374</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" data-search="正定隆兴寺古槐 zhengding longxing temple locust   windmemories cc by-sa 4.0 zhengding-longxing-locust">
+  <a class="card__media" href="https://nature.guobao.org/zhengding-longxing-locust/" aria-label="正定隆兴寺古槐">
+    <img src="/images/nature/zhengding-longxing-locust/zhengding-longxing-locust-commons-w800.webp" alt="正定隆兴寺古槐 — Zhengding Longxing Temple Locust" width="800" height="1200" loading="lazy" decoding="async">
+  </a>
+  <div class="card__body">
+    <span class="card__badge">同类题材参考图 · Reference image</span>
+    <h2 class="card__title">正定隆兴寺古槐</h2>
+    <p class="card__title-en">Zhengding Longxing Temple Locust</p>
+    
+    <p class="card__meta">Windmemories · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    <div class="card__links">
+      <a href="https://nature.guobao.org/zhengding-longxing-locust/">查看中文条目 →</a>
+      <a href="https://nature.guobao.org/en/zhengding-longxing-locust/">English entry →</a>
+      <a href="https://commons.wikimedia.org/wiki/File:20250913_Three_Terraces_03.jpg" target="_blank" rel="noopener">原始来源 ↗</a>
+    </div>
+    <details>
+      <summary>下载 · Download</summary>
+      <div class="variants"><a href="/images/nature/zhengding-longxing-locust/zhengding-longxing-locust-commons-w480.webp" download target="_blank" rel="noopener">480w WebP</a><a href="/images/nature/zhengding-longxing-locust/zhengding-longxing-locust-commons-w800.webp" download target="_blank" rel="noopener">800w WebP</a><a href="/images/nature/zhengding-longxing-locust/zhengding-longxing-locust-commons-w1200.webp" download target="_blank" rel="noopener">1200w WebP</a><a href="/images/nature/zhengding-longxing-locust/zhengding-longxing-locust-commons.jpg" download target="_blank" rel="noopener">原图 1200×1800</a></div>
+    </details>
+  </div>
+</article>
+  </section>
+  <div class="empty-state" id="imgEmpty" hidden>
+    <div class="big">🔍</div>
+    <h2>没有找到匹配的图片</h2>
+    <p>换个关键词试试，或清空搜索查看全部 100 张图片。</p>
+  </div>
+</main>
+<footer>
+  图片版权归原作者所有，均按各图标注的许可协议（CC BY / CC BY-SA / 公有领域等）使用；署名与原始来源见每张图片卡片。<br>
+  <a href="https://test.guobao.org/gallery/">国宝地图总画廊</a> · <a href="https://test.guobao.org/">国宝地图主站</a> · <a href="https://test.guobao.org/map/">全国国宝地图</a>
+</footer>
+<script>
+(function(){var b=document.getElementById('themeToggle');if(b){b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);try{localStorage.setItem('guobao_theme',d);}catch(e){}});}})();
+(function(){var q=document.getElementById('imgSearch'),cards=Array.prototype.slice.call(document.querySelectorAll('.card')),count=document.getElementById('imgCount'),empty=document.getElementById('imgEmpty');if(!q)return;q.addEventListener('input',function(){var s=q.value.trim().toLowerCase(),n=0;cards.forEach(function(c){var hit=!s||(c.getAttribute('data-search')||'').indexOf(s)!==-1;c.hidden=!hit;if(hit)n++;});count.textContent='共 '+n+' 张';if(empty)empty.hidden=n!==0;});})();
+</script>
+</body>
+</html>
